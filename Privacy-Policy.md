@@ -1,4 +1,4 @@
-*Last Updated: Dec. 12, 2022*
+*Last Updated: Apr. 9, 2023*
 
 This Privacy Policy documentation informs you of the policies regarding any collection, storage, use, and disclosure of information received from users of Conch Bay.
 
@@ -6,7 +6,7 @@ This Privacy Policy documentation informs you of the policies regarding any coll
 
 When you log in your Nintendo Account, your personal information will be used by Conch Bay.
 
-Conch Bay requires acquiring tokens to access SplatNet 3. The process involves making a secure request to non-Nintendo [imink](https://github.com/JoneWang/imink/wiki/imink-API-Documentation) with minimal, non-identifying information, and this information will not be logged or stored. See the [imink Privacy Policy](https://github.com/JoneWang/imink/wiki/Privacy-Policy) for more information.
+Conch Bay requires acquiring tokens to access SplatNet 3. The process involves making a secure request to non-Nintendo [imink](https://github.com/JoneWang/imink/wiki/imink-API-Documentation) with minimal, non-identifying information. This information will not be logged or stored, please see the [imink Privacy Policy](https://github.com/JoneWang/imink/wiki/Privacy-Policy) for more information.
 
 # Disclaimer
 
