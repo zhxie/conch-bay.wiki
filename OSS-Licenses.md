@@ -32119,7 +32119,7 @@ cd example && npm run ios
 ```
 ~~~
 
-# [react-native@0.71.6](https://github.com/facebook/react-native)
+# [react-native@0.71.7](https://github.com/facebook/react-native)
 
 ~~~
 MIT License
