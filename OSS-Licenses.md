@@ -35203,7 +35203,7 @@ ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
 OTHER DEALINGS IN THE SOFTWARE.
 ~~~
 
-# [splatnet3-types@0.2.20230227204004](git@gitlab.fancy.org.uk:samuel/splatnet3-types)
+# [splatnet3-types@0.2.20230601143335](git@gitlab.fancy.org.uk:samuel/splatnet3-types)
 
 ~~~
 SplatNet 3 types
