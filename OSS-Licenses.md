@@ -7245,7 +7245,7 @@ MIT License
     SOFTWARE
 ~~~
 
-# [@typescript-eslint/eslint-plugin@5.57.1](https://github.com/typescript-eslint/typescript-eslint)
+# [@typescript-eslint/eslint-plugin@5.60.0](https://github.com/typescript-eslint/typescript-eslint)
 
 ~~~
 MIT License
@@ -7271,7 +7271,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@typescript-eslint/parser@5.57.1](https://github.com/typescript-eslint/typescript-eslint)
+# [@typescript-eslint/parser@5.60.0](https://github.com/typescript-eslint/typescript-eslint)
 
 ~~~
 TypeScript ESLint Parser
@@ -7298,7 +7298,7 @@ ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ~~~
 
-# [@typescript-eslint/scope-manager@5.57.1](https://github.com/typescript-eslint/typescript-eslint)
+# [@typescript-eslint/scope-manager@5.60.0](https://github.com/typescript-eslint/typescript-eslint)
 
 ~~~
 MIT License
@@ -7324,7 +7324,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@typescript-eslint/type-utils@5.57.1](https://github.com/typescript-eslint/typescript-eslint)
+# [@typescript-eslint/type-utils@5.60.0](https://github.com/typescript-eslint/typescript-eslint)
 
 ~~~
 MIT License
@@ -7350,7 +7350,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@typescript-eslint/types@5.57.1](https://github.com/typescript-eslint/typescript-eslint)
+# [@typescript-eslint/types@5.60.0](https://github.com/typescript-eslint/typescript-eslint)
 
 ~~~
 MIT License
@@ -7376,7 +7376,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@typescript-eslint/typescript-estree@5.57.1](https://github.com/typescript-eslint/typescript-eslint)
+# [@typescript-eslint/typescript-estree@5.60.0](https://github.com/typescript-eslint/typescript-eslint)
 
 ~~~
 TypeScript ESTree
@@ -7407,7 +7407,7 @@ ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ~~~
 
-# [@typescript-eslint/utils@5.57.1](https://github.com/typescript-eslint/typescript-eslint)
+# [@typescript-eslint/utils@5.60.0](https://github.com/typescript-eslint/typescript-eslint)
 
 ~~~
 MIT License
@@ -7433,7 +7433,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@typescript-eslint/visitor-keys@5.57.1](https://github.com/typescript-eslint/typescript-eslint)
+# [@typescript-eslint/visitor-keys@5.60.0](https://github.com/typescript-eslint/typescript-eslint)
 
 ~~~
 MIT License
