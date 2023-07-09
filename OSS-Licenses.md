@@ -7897,7 +7897,7 @@ MIT License
     SOFTWARE
 ~~~
 
-# [@types/react@18.0.33](https://github.com/DefinitelyTyped/DefinitelyTyped)
+# [@types/react@18.2.14](https://github.com/DefinitelyTyped/DefinitelyTyped)
 
 ~~~
 MIT License
