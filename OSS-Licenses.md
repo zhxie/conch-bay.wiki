@@ -12679,7 +12679,7 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ~~~
 
-# [conch-bay@1.6.1]()
+# [conch-bay@1.7.0]()
 
 ~~~
 MIT License
@@ -38661,7 +38661,7 @@ ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
 OTHER DEALINGS IN THE SOFTWARE.
 ~~~
 
-# [splatnet3-types@0.2.20230610222246](git@gitlab.fancy.org.uk:samuel/splatnet3-types)
+# [splatnet3-types@0.2.20230615193659](git@gitlab.fancy.org.uk:samuel/splatnet3-types)
 
 ~~~
 SplatNet 3 types
