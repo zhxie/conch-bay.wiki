@@ -6777,7 +6777,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-clean@11.3.3](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-clean@11.3.5](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -6803,7 +6803,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-config@11.3.3](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-config@11.3.5](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -6829,7 +6829,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-debugger-ui@11.3.3](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-debugger-ui@11.3.5](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -6855,7 +6855,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-doctor@11.3.3](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-doctor@11.3.5](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -6881,7 +6881,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-hermes@11.3.3](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-hermes@11.3.5](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -6907,7 +6907,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-platform-android@11.3.3](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-platform-android@11.3.5](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -6933,7 +6933,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-platform-ios@11.3.3](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-platform-ios@11.3.5](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -6959,7 +6959,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-plugin-metro@11.3.3](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-plugin-metro@11.3.5](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -6985,7 +6985,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-server-api@11.3.3](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-server-api@11.3.5](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -7011,7 +7011,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-tools@11.3.3](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-tools@11.3.5](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -7037,7 +7037,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-types@11.3.3](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-types@11.3.5](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -7063,7 +7063,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli@11.3.3](https://github.com/react-native-community/cli)
+# [@react-native-community/cli@11.3.5](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -15802,7 +15802,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [expo-document-picker@11.5.2](https://github.com/expo/expo)
+# [expo-document-picker@11.5.3](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -15959,7 +15959,7 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-image@1.3.1](https://github.com/expo/expo)
+# [expo-image@1.3.2](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -20301,7 +20301,7 @@ FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
 OTHER DEALINGS IN THE SOFTWARE.
 ~~~
 
-# [hermes-estree@0.8.0](https://github.com/facebook/hermes)
+# [hermes-estree@0.12.0](https://github.com/facebook/hermes)
 
 ~~~
 MIT License
@@ -20327,7 +20327,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [hermes-parser@0.8.0](https://github.com/facebook/hermes)
+# [hermes-parser@0.12.0](https://github.com/facebook/hermes)
 
 ~~~
 MIT License
@@ -25470,25 +25470,25 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [metro-babel-transformer@0.76.5](https://github.com/facebook/metro)
+# [metro-babel-transformer@0.76.7](https://github.com/facebook/metro)
 
 ~~~
 
 ~~~
 
-# [metro-cache-key@0.76.5](https://github.com/facebook/metro)
+# [metro-cache-key@0.76.7](https://github.com/facebook/metro)
 
 ~~~
 
 ~~~
 
-# [metro-cache@0.76.5](https://github.com/facebook/metro)
+# [metro-cache@0.76.7](https://github.com/facebook/metro)
 
 ~~~
 
 ~~~
 
-# [metro-config@0.76.5](https://github.com/facebook/metro)
+# [metro-config@0.76.7](https://github.com/facebook/metro)
 
 ~~~
 # Metro Config
@@ -25496,7 +25496,7 @@ SOFTWARE.
 🚇 Config resolver and transformer for [Metro](https://facebook.github.io/metro/).
 ~~~
 
-# [metro-core@0.76.5](https://github.com/facebook/metro)
+# [metro-core@0.76.7](https://github.com/facebook/metro)
 
 ~~~
 # Metro
@@ -25506,7 +25506,7 @@ SOFTWARE.
 (TODO)
 ~~~
 
-# [metro-file-map@0.76.5](https://github.com/facebook/metro)
+# [metro-file-map@0.76.7](https://github.com/facebook/metro)
 
 ~~~
 # \[Experimental\] Metro File Map
@@ -25523,19 +25523,19 @@ If you need to rely on `metro-file-map` APIs directly please
 use case.
 ~~~
 
-# [metro-inspector-proxy@0.76.5](https://github.com/facebook/metro)
+# [metro-inspector-proxy@0.76.7](https://github.com/facebook/metro)
 
 ~~~
 
 ~~~
 
-# [metro-minify-terser@0.76.5](https://github.com/facebook/metro)
+# [metro-minify-terser@0.76.7](https://github.com/facebook/metro)
 
 ~~~
 
 ~~~
 
-# [metro-minify-uglify@0.76.5](https://github.com/facebook/metro)
+# [metro-minify-uglify@0.76.7](https://github.com/facebook/metro)
 
 ~~~
 
@@ -25587,13 +25587,59 @@ You can further customize your Babel configuration by specifying plugins and oth
 If you get stuck configuring Babel, please ask a question on Stack Overflow or find a consultant for help. If you discover a bug, please open up an issue.
 ~~~
 
-# [metro-react-native-babel-transformer@0.76.5](https://github.com/facebook/metro)
+# [metro-react-native-babel-preset@0.76.7](https://github.com/facebook/metro)
+
+~~~
+# metro-react-native-babel-preset
+
+Babel presets for [React Native](https://reactnative.dev) applications. React Native itself uses this Babel preset by default when transforming your app's source code.
+
+If you wish to use a custom Babel configuration by writing a `babel.config.js` file in your project's root directory, you must specify all the plugins necessary to transform your code. React Native does not apply its default Babel configuration in this case. So, to make your life easier, you can use this preset to get the default configuration and then specify more plugins that run before it.
+
+## Usage
+
+As mentioned above, you only need to use this preset if you are writing a custom `babel.config.js` file.
+
+### Installation
+
+Install `metro-react-native-babel-preset` in your app:
+
+with `npm`:
+
+```sh
+npm i metro-react-native-babel-preset --save-dev
+```
+
+or with `yarn`:
+
+```sh
+yarn add -D metro-react-native-babel-preset
+```
+
+### Configuring Babel
+
+Then, create a file called `babel.config.js` in your project's root directory. The existence of this `babel.config.js` file will tell React Native to use your custom Babel configuration instead of its own. Then load this preset:
+
+```
+{
+  "presets": ["module:metro-react-native-babel-preset"]
+}
+```
+
+You can further customize your Babel configuration by specifying plugins and other options. See [Babel's `babel.config.js` documentation](https://babeljs.io/docs/en/config-files/) to learn more.
+
+## Help and Support
+
+If you get stuck configuring Babel, please ask a question on Stack Overflow or find a consultant for help. If you discover a bug, please open up an issue.
+~~~
+
+# [metro-react-native-babel-transformer@0.76.7](https://github.com/facebook/metro)
 
 ~~~
 
 ~~~
 
-# [metro-resolver@0.76.5](https://github.com/facebook/metro)
+# [metro-resolver@0.76.7](https://github.com/facebook/metro)
 
 ~~~
 # metro-resolver
@@ -25601,13 +25647,13 @@ If you get stuck configuring Babel, please ask a question on Stack Overflow or f
 🚇 [Metro](https://facebook.github.io/metro/) resolution logic
 ~~~
 
-# [metro-runtime@0.76.5](https://github.com/facebook/metro)
+# [metro-runtime@0.76.7](https://github.com/facebook/metro)
 
 ~~~
 
 ~~~
 
-# [metro-source-map@0.76.5](https://github.com/facebook/metro)
+# [metro-source-map@0.76.7](https://github.com/facebook/metro)
 
 ~~~
 # Metro
@@ -25617,25 +25663,25 @@ If you get stuck configuring Babel, please ask a question on Stack Overflow or f
 (TODO)
 ~~~
 
-# [metro-symbolicate@0.76.5](https://github.com/facebook/metro)
+# [metro-symbolicate@0.76.7](https://github.com/facebook/metro)
 
 ~~~
 
 ~~~
 
-# [metro-transform-plugins@0.76.5](https://github.com/facebook/metro)
+# [metro-transform-plugins@0.76.7](https://github.com/facebook/metro)
 
 ~~~
 
 ~~~
 
-# [metro-transform-worker@0.76.5](https://github.com/facebook/metro)
+# [metro-transform-worker@0.76.7](https://github.com/facebook/metro)
 
 ~~~
 
 ~~~
 
-# [metro@0.76.5](https://github.com/facebook/metro)
+# [metro@0.76.7](https://github.com/facebook/metro)
 
 ~~~
 # Metro
@@ -27417,7 +27463,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ~~~
 
-# [ob1@0.76.5](https://github.com/facebook/metro)
+# [ob1@0.76.7](https://github.com/facebook/metro)
 
 ~~~
 # ob1
@@ -35972,7 +36018,7 @@ cd example && npm run ios
 ```
 ~~~
 
-# [react-native@0.72.1](https://github.com/facebook/react-native)
+# [react-native@0.72.3](https://github.com/facebook/react-native)
 
 ~~~
 MIT License
