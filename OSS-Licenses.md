@@ -18583,7 +18583,7 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-sqlite@11.3.1](https://github.com/expo/expo)
+# [expo-sqlite@11.3.2](https://github.com/expo/expo)
 
 ~~~
 <p>
