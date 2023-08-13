@@ -15847,7 +15847,7 @@ This package only supports iOS. On Android, a plain `View` with a translucent ba
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-clipboard@4.3.0](https://github.com/expo/expo)
+# [expo-clipboard@4.3.1](https://github.com/expo/expo)
 
 ~~~
 <p>
