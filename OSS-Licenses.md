@@ -6803,7 +6803,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-clean@11.3.5](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-clean@11.3.6](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -6829,7 +6829,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-config@11.3.5](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-config@11.3.6](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -6855,7 +6855,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-debugger-ui@11.3.5](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-debugger-ui@11.3.6](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -6881,7 +6881,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-doctor@11.3.5](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-doctor@11.3.6](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -6907,7 +6907,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-hermes@11.3.5](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-hermes@11.3.6](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -6933,7 +6933,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-platform-android@11.3.5](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-platform-android@11.3.6](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -6959,7 +6959,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-platform-ios@11.3.5](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-platform-ios@11.3.6](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -6985,7 +6985,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-plugin-metro@11.3.5](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-plugin-metro@11.3.6](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -7011,7 +7011,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-server-api@11.3.5](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-server-api@11.3.6](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -7037,7 +7037,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-tools@11.3.5](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-tools@11.3.6](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -7063,7 +7063,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-types@11.3.5](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-types@11.3.6](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -7089,7 +7089,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli@11.3.5](https://github.com/react-native-community/cli)
+# [@react-native-community/cli@11.3.6](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -7264,7 +7264,7 @@ yarn add @react-native/gradle-plugin
 
 ~~~
 
-# [@react-native/virtualized-lists@0.72.6](https://github.com/facebook/react-native)
+# [@react-native/virtualized-lists@0.72.8](https://github.com/facebook/react-native)
 
 ~~~
 
@@ -25960,6 +25960,12 @@ If you get stuck configuring Babel, please ask a question on Stack Overflow or f
 
 ~~~
 
+# [metro-runtime@0.76.8](https://github.com/facebook/metro)
+
+~~~
+
+~~~
+
 # [metro-source-map@0.76.7](https://github.com/facebook/metro)
 
 ~~~
@@ -25970,7 +25976,23 @@ If you get stuck configuring Babel, please ask a question on Stack Overflow or f
 (TODO)
 ~~~
 
+# [metro-source-map@0.76.8](https://github.com/facebook/metro)
+
+~~~
+# Metro
+
+🚇 The source map generator for [Metro](https://facebook.github.io/metro/).
+
+(TODO)
+~~~
+
 # [metro-symbolicate@0.76.7](https://github.com/facebook/metro)
+
+~~~
+
+~~~
+
+# [metro-symbolicate@0.76.8](https://github.com/facebook/metro)
 
 ~~~
 
@@ -27771,6 +27793,14 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 ~~~
 
 # [ob1@0.76.7](https://github.com/facebook/metro)
+
+~~~
+# ob1
+
+A small library for working with 0- and 1-based offsets in a type-checked way.
+~~~
+
+# [ob1@0.76.8](https://github.com/facebook/metro)
 
 ~~~
 # ob1
@@ -36178,6 +36208,18 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
+# [react-native-quick-sqlite@8.0.4](https://github.com/margelo/react-native-quick-sqlite)
+
+~~~
+Copyright 2021 Oscar Franco
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+~~~
+
 # [react-native-responsive-linechart@5.7.1](https://github.com/N1ghtly/react-native-responsive-linechart)
 
 ~~~
@@ -36391,7 +36433,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [react-native@0.72.3](https://github.com/facebook/react-native)
+# [react-native@0.72.4](https://github.com/facebook/react-native)
 
 ~~~
 MIT License
