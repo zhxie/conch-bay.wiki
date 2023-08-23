@@ -36407,7 +36407,7 @@ cd example && npm run ios
 ```
 ~~~
 
-# [react-native-webview@13.2.2](https://github.com/react-native-webview/react-native-webview)
+# [react-native-webview@13.3.1](https://github.com/react-native-webview/react-native-webview)
 
 ~~~
 MIT License
