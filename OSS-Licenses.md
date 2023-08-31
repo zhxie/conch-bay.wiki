@@ -39168,7 +39168,7 @@ ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
 OTHER DEALINGS IN THE SOFTWARE.
 ~~~
 
-# [splatnet3-types@0.2.20230615193659](git@gitlab.fancy.org.uk:samuel/splatnet3-types)
+# [splatnet3-types@0.2.20230830134457](git@gitlab.fancy.org.uk:samuel/splatnet3-types)
 
 ~~~
 SplatNet 3 types
