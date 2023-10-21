@@ -36515,7 +36515,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [react-native@0.72.5](https://github.com/facebook/react-native)
+# [react-native@0.72.6](https://github.com/facebook/react-native)
 
 ~~~
 MIT License
