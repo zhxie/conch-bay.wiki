@@ -16192,7 +16192,7 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-image@1.3.4](https://github.com/expo/expo)
+# [expo-image@1.3.5](https://github.com/expo/expo)
 
 ~~~
 <p>
