@@ -1,0 +1,1 @@
+You may join the Beta version with [TestFlight](https://testflight.apple.com/join/JzrEy6eY) on iOS, or download the unsigned beta APK directly in [Actions](https://github.com/zhxie/conch-bay/actions/workflows/build.yaml) (GitHub account required).
