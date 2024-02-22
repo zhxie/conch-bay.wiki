@@ -5314,7 +5314,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ~~~
 
-# [@expo/cli@0.17.1](https://github.com/expo/expo)
+# [@expo/cli@0.17.5](https://github.com/expo/expo)
 
 ~~~
 <!-- Title -->
@@ -6003,6 +6003,32 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
+# [@expo/metro-config@0.17.4](https://github.com/expo/expo)
+
+~~~
+The MIT License (MIT)
+
+Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+~~~
+
 # [@expo/osascript@2.0.33](https://github.com/expo/expo-cli)
 
 ~~~
@@ -6068,7 +6094,7 @@ SOFTWARE.
 Forked from this [repo](https://github.com/TooTallNate/plist.js).
 ~~~
 
-# [@expo/prebuild-config@6.7.3](https://github.com/expo/expo)
+# [@expo/prebuild-config@6.7.4](https://github.com/expo/expo)
 
 ~~~
 The MIT License (MIT)
@@ -7491,7 +7517,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-clean@12.3.0](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-clean@12.3.2](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -7517,7 +7543,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-config@12.3.0](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-config@12.3.2](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -7543,7 +7569,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-debugger-ui@12.3.0](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-debugger-ui@12.3.2](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -7569,7 +7595,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-doctor@12.3.0](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-doctor@12.3.2](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -7595,7 +7621,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-hermes@12.3.0](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-hermes@12.3.2](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -7621,7 +7647,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-platform-android@12.3.0](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-platform-android@12.3.2](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -7647,7 +7673,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-platform-ios@12.3.0](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-platform-ios@12.3.2](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -7673,7 +7699,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-plugin-metro@12.3.0](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-plugin-metro@12.3.2](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -7699,7 +7725,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-server-api@12.3.0](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-server-api@12.3.2](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -7725,7 +7751,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-tools@12.3.0](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-tools@12.3.2](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -7751,7 +7777,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-types@12.3.0](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-types@12.3.2](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -7777,7 +7803,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli@12.3.0](https://github.com/react-native-community/cli)
+# [@react-native-community/cli@12.3.2](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -7927,7 +7953,79 @@ To run the tests in this package, run the following commands from the React Nati
 2. `yarn jest packages/babel-plugin-codegen`.
 ~~~
 
+# [@react-native/babel-plugin-codegen@0.73.4](https://github.com/facebook/react-native)
+
+~~~
+# @react-native/babel-plugin-codegen
+
+[![Version][version-badge]][package]
+
+## Installation
+
+```
+yarn add --dev @babel/core @react-native/babel-plugin-codegen
+```
+
+*Note: We're using `yarn` to install deps. Feel free to change commands to use `npm` 3+ and `npx` if you like*
+
+[version-badge]: https://img.shields.io/npm/v/@react-native/babel-plugin-codegen?style=flat-square
+[package]: https://www.npmjs.com/package/@react-native/babel-plugin-codegen
+
+## Testing
+
+To run the tests in this package, run the following commands from the React Native root folder:
+
+1. `yarn` to install the dependencies. You just need to run this once
+2. `yarn jest packages/babel-plugin-codegen`.
+~~~
+
 # [@react-native/babel-preset@0.73.19](https://github.com/facebook/react-native)
+
+~~~
+# @react-native/babel-preset
+
+Babel presets for [React Native](https://reactnative.dev) applications. React Native itself uses this Babel preset by default when transforming your app's source code.
+
+If you wish to use a custom Babel configuration by writing a `babel.config.js` file in your project's root directory, you must specify all the plugins necessary to transform your code. React Native does not apply its default Babel configuration in this case. So, to make your life easier, you can use this preset to get the default configuration and then specify more plugins that run before it.
+
+## Usage
+
+As mentioned above, you only need to use this preset if you are writing a custom `babel.config.js` file.
+
+### Installation
+
+Install `@react-native/babel-preset` in your app:
+
+with `npm`:
+
+```sh
+npm i @react-native/babel-preset --save-dev
+```
+
+or with `yarn`:
+
+```sh
+yarn add -D @react-native/babel-preset
+```
+
+### Configuring Babel
+
+Then, create a file called `babel.config.js` in your project's root directory. The existence of this `babel.config.js` file will tell React Native to use your custom Babel configuration instead of its own. Then load this preset:
+
+```
+{
+  "presets": ["module:@react-native/babel-preset"]
+}
+```
+
+You can further customize your Babel configuration by specifying plugins and other options. See [Babel's `babel.config.js` documentation](https://babeljs.io/docs/en/config-files/) to learn more.
+
+## Help and Support
+
+If you get stuck configuring Babel, please ask a question on Stack Overflow or find a consultant for help. If you discover a bug, please open up an issue.
+~~~
+
+# [@react-native/babel-preset@0.73.21](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/babel-preset
@@ -7999,7 +8097,33 @@ To run the tests in this package, run the following commands from the React Nati
 2. `yarn jest packages/react-native-codegen`.
 ~~~
 
-# [@react-native/community-cli-plugin@0.73.12](https://github.com/facebook/react-native)
+# [@react-native/codegen@0.73.3](https://github.com/facebook/react-native)
+
+~~~
+# @react-native/codegen
+
+[![Version][version-badge]][package]
+
+## Installation
+
+```
+yarn add --dev @react-native/codegen
+```
+
+*Note: We're using `yarn` to install deps. Feel free to change commands to use `npm` 3+ and `npx` if you like*
+
+[version-badge]: https://img.shields.io/npm/v/@react-native/codegen?style=flat-square
+[package]: https://www.npmjs.com/package/@react-native/codegen
+
+## Testing
+
+To run the tests in this package, run the following commands from the React Native root folder:
+
+1. `yarn` to install the dependencies. You just need to run this once
+2. `yarn jest packages/react-native-codegen`.
+~~~
+
+# [@react-native/community-cli-plugin@0.73.16](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/community-cli-plugin
@@ -8266,7 +8390,7 @@ To run the tests in this package, run the following commands from the React Nati
 2. `yarn jest packages/polyfills`.
 ~~~
 
-# [@react-native/metro-babel-transformer@0.73.13](https://github.com/facebook/react-native)
+# [@react-native/metro-babel-transformer@0.73.15](https://github.com/facebook/react-native)
 
 ~~~
 
@@ -17714,7 +17838,7 @@ npx expo install expo-asset
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-background-fetch@11.8.0](https://github.com/expo/expo)
+# [expo-background-fetch@11.8.1](https://github.com/expo/expo)
 
 ~~~
 # expo-background-fetch
@@ -17763,7 +17887,7 @@ This module might listen when the device is starting up. It's necessary to conti
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-blur@12.9.1](https://github.com/expo/expo)
+# [expo-blur@12.9.2](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -17899,7 +18023,7 @@ In a monorepo, the `expo-constants` package might be in a different folder than 
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-crypto@12.8.0](https://github.com/expo/expo)
+# [expo-crypto@12.8.1](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -18120,7 +18244,54 @@ This module requires permissions to interact with the filesystem and create resu
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-font@11.10.2](https://github.com/expo/expo)
+# [expo-file-system@16.0.6](https://github.com/expo/expo)
+
+~~~
+<p>
+  <a href="https://docs.expo.dev/versions/latest/sdk/filesystem/">
+    <img
+      src="../../.github/resources/expo-file-system.svg"
+      alt="expo-file-system"
+      height="64" />
+  </a>
+</p>
+
+Provides access to the local file system on the device.
+
+# API documentation
+
+- [Documentation for the main branch](https://github.com/expo/expo/blob/main/docs/pages/versions/unversioned/sdk/filesystem.mdx)
+- [Documentation for the latest stable release](https://docs.expo.dev/versions/latest/sdk/filesystem/)
+
+# Installation in managed Expo projects
+
+For [managed](https://docs.expo.dev/archive/managed-vs-bare/) Expo projects, please follow the installation instructions in the [API documentation for the latest stable release](https://docs.expo.dev/versions/latest/sdk/filesystem/).
+
+# Installation in bare React Native projects
+
+For bare React Native projects, you must ensure that you have [installed and configured the `expo` package](https://docs.expo.dev/bare/installing-expo-modules/) before continuing.
+
+## Installation in bare iOS React Native project
+
+No additional set up necessary.
+
+## Installation in bare Android React Native project
+
+This module requires permissions to interact with the filesystem and create resumable downloads. The `READ_EXTERNAL_STORAGE`, `WRITE_EXTERNAL_STORAGE` and `INTERNET` permissions are automatically added.
+
+```xml
+<!-- Added permissions -->
+<uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+<uses-permission android:name="android.permission.INTERNET" />
+```
+
+# Contributing
+
+Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
+~~~
+
+# [expo-font@11.10.3](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -18166,7 +18337,7 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-image@1.10.4](https://github.com/expo/expo)
+# [expo-image@1.10.6](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -18412,7 +18583,7 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-modules-autolinking@1.10.2](https://github.com/expo/expo)
+# [expo-modules-autolinking@1.10.3](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -18450,7 +18621,7 @@ npm install expo-modules-autolinking
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-modules-core@1.11.7](https://github.com/expo/expo)
+# [expo-modules-core@1.11.9](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -18553,7 +18724,7 @@ You can read more about the scripts and libraries used in the examples above in 
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-notifications@0.27.4](https://github.com/expo/expo)
+# [expo-notifications@0.27.6](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -20607,7 +20778,7 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-sqlite@13.2.1](https://github.com/expo/expo)
+# [expo-sqlite@13.2.2](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -20732,7 +20903,7 @@ Contributions are very welcome! Please refer to guidelines described in the [con
 [expo-modules]: https://docs.expo.dev/bare/installing-expo-modules/
 ~~~
 
-# [expo-task-manager@11.7.0](https://github.com/expo/expo)
+# [expo-task-manager@11.7.2](https://github.com/expo/expo)
 
 ~~~
 # expo-task-manager
@@ -20773,7 +20944,7 @@ No additional set up necessary.
 Contributions are welcome! Please refer to the guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-web-browser@12.8.1](https://github.com/expo/expo)
+# [expo-web-browser@12.8.2](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -20819,7 +20990,7 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo@50.0.2](https://github.com/expo/expo)
+# [expo@50.0.7](https://github.com/expo/expo)
 
 ~~~
 # expo
@@ -30863,6 +31034,32 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ~~~
 
+# [picomatch@3.0.1](https://github.com/micromatch/picomatch)
+
+~~~
+The MIT License (MIT)
+
+Copyright (c) 2017-present, Jon Schlinkert.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+~~~
+
 # [pify@4.0.1](https://github.com/sindresorhus/pify)
 
 ~~~
@@ -38430,7 +38627,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [react-native@0.73.2](https://github.com/facebook/react-native)
+# [react-native@0.73.4](https://github.com/facebook/react-native)
 
 ~~~
 MIT License
