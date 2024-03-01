@@ -5314,7 +5314,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ~~~
 
-# [@expo/cli@0.17.5](https://github.com/expo/expo)
+# [@expo/cli@0.17.6](https://github.com/expo/expo)
 
 ~~~
 <!-- Title -->
@@ -6003,7 +6003,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@expo/metro-config@0.17.4](https://github.com/expo/expo)
+# [@expo/metro-config@0.17.5](https://github.com/expo/expo)
 
 ~~~
 The MIT License (MIT)
@@ -18244,7 +18244,7 @@ This module requires permissions to interact with the filesystem and create resu
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-file-system@16.0.6](https://github.com/expo/expo)
+# [expo-file-system@16.0.7](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -20990,7 +20990,7 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo@50.0.7](https://github.com/expo/expo)
+# [expo@50.0.8](https://github.com/expo/expo)
 
 ~~~
 # expo
