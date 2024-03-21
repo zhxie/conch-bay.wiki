@@ -7543,7 +7543,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-clean@12.3.2](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-clean@12.3.6](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -7569,7 +7569,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-config@12.3.2](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-config@12.3.6](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -7595,7 +7595,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-debugger-ui@12.3.2](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-debugger-ui@12.3.6](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -7621,7 +7621,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-doctor@12.3.2](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-doctor@12.3.6](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -7647,7 +7647,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-hermes@12.3.2](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-hermes@12.3.6](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -7673,7 +7673,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-platform-android@12.3.2](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-platform-android@12.3.6](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -7699,7 +7699,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-platform-ios@12.3.2](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-platform-ios@12.3.6](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -7725,7 +7725,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-plugin-metro@12.3.2](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-plugin-metro@12.3.6](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -7751,7 +7751,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-server-api@12.3.2](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-server-api@12.3.6](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -7777,7 +7777,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-tools@12.3.2](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-tools@12.3.6](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -7803,7 +7803,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-types@12.3.2](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-types@12.3.6](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -7829,7 +7829,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli@12.3.2](https://github.com/react-native-community/cli)
+# [@react-native-community/cli@12.3.6](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -8149,7 +8149,7 @@ To run the tests in this package, run the following commands from the React Nati
 2. `yarn jest packages/react-native-codegen`.
 ~~~
 
-# [@react-native/community-cli-plugin@0.73.16](https://github.com/facebook/react-native)
+# [@react-native/community-cli-plugin@0.73.17](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/community-cli-plugin
@@ -8273,6 +8273,96 @@ The compiled frontend assets are checked into the React Native repo. Run `node s
 ~~~
 
 # [@react-native/dev-middleware@0.73.7](https://github.com/facebook/react-native)
+
+~~~
+# @react-native/dev-middleware
+
+![npm package](https://img.shields.io/npm/v/@react-native/dev-middleware?color=brightgreen&label=npm%20package)
+
+Dev server middleware supporting core React Native development features. This package is preconfigured in all React Native projects.
+
+## Usage
+
+Middleware can be attached to a dev server (e.g. [Metro](https://facebook.github.io/metro/docs/getting-started)) using the `createDevMiddleware` API.
+
+```js
+import { createDevMiddleware } from '@react-native/dev-middleware';
+
+function myDevServerImpl(args) {
+  ...
+
+  const {middleware, websocketEndpoints} = createDevMiddleware({
+    projectRoot: metroConfig.projectRoot,
+    serverBaseUrl: `http://${args.host}:${args.port}`,
+    logger,
+  });
+
+  await Metro.runServer(metroConfig, {
+    host: args.host,
+    ...,
+    unstable_extraMiddleware: [
+      middleware,
+      // Optionally extend with additional HTTP middleware
+    ],
+    websocketEndpoints: {
+      ...websocketEndpoints,
+      // Optionally extend with additional WebSocket endpoints
+    },
+  });
+}
+```
+
+## Included middleware
+
+`@react-native/dev-middleware` is designed for integrators such as [`@expo/dev-server`](https://www.npmjs.com/package/@expo/dev-server) and [`@react-native/community-cli-plugin`](https://github.com/facebook/react-native/tree/main/packages/community-cli-plugin). It provides a common default implementation for core React Native dev server responsibilities.
+
+We intend to keep this to a narrow set of functionality, based around:
+
+- **Debugging** — The [Chrome DevTools protocol (CDP)](https://chromedevtools.github.io/devtools-protocol/) endpoints supported by React Native, including the Inspector Proxy, which facilitates connections with multiple devices.
+- **Dev actions** — Endpoints implementing core [Dev Menu](https://reactnative.dev/docs/debugging#accessing-the-dev-menu) actions, e.g. reloading the app, opening the debugger frontend.
+
+### HTTP endpoints
+
+<small>`DevMiddlewareAPI.middleware`</small>
+
+These are exposed as a [`connect`](https://www.npmjs.com/package/connect) middleware handler, assignable to `Metro.runServer` or other compatible HTTP servers.
+
+#### GET `/json/list`, `/json` ([CDP](https://chromedevtools.github.io/devtools-protocol/#endpoints))
+
+Returns the list of available WebSocket targets for all connected React Native app sessions.
+
+#### GET `/json/version` ([CDP](https://chromedevtools.github.io/devtools-protocol/#endpoints))
+
+Returns version metadata used by Chrome DevTools.
+
+#### POST `/open-debugger`
+
+Open the JavaScript debugger for a given CDP target (direct Hermes debugging).
+
+<details>
+<summary>Example</summary>
+
+    curl -X POST 'http://localhost:8081/open-debugger?appId=com.meta.RNTester'
+</details>
+
+### WebSocket endpoints
+
+<small>`DevMiddlewareAPI.websocketEndpoints`</small>
+
+#### `/inspector/device`
+
+WebSocket handler for registering device connections.
+
+#### `/inspector/debug`
+
+WebSocket handler that proxies CDP messages to/from the corresponding device.
+
+## Contributing
+
+Changes to this package can be made locally and tested against the `rn-tester` app, per the [Contributing guide](https://reactnative.dev/contributing/overview#contributing-code). During development, this package is automatically run from source with no build step.
+~~~
+
+# [@react-native/dev-middleware@0.73.8](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/dev-middleware
@@ -20804,7 +20894,7 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-sqlite@13.3.0](https://github.com/expo/expo)
+# [expo-sqlite@13.4.0](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -21016,7 +21106,7 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo@50.0.13](https://github.com/expo/expo)
+# [expo@50.0.14](https://github.com/expo/expo)
 
 ~~~
 # expo
@@ -23833,101 +23923,6 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
-~~~
-
-# [ip@1.1.8](https://github.com/indutny/node-ip)
-
-~~~
-# IP  
-[![](https://badge.fury.io/js/ip.svg)](https://www.npmjs.com/package/ip)  
-
-IP address utilities for node.js
-
-## Installation
-
-###  npm
-```shell
-npm install ip
-```
-
-### git
-
-```shell
-git clone https://github.com/indutny/node-ip.git
-```
-  
-## Usage
-Get your ip address, compare ip addresses, validate ip addresses, etc.
-
-```js
-var ip = require('ip');
-
-ip.address() // my ip address
-ip.isEqual('::1', '::0:1'); // true
-ip.toBuffer('127.0.0.1') // Buffer([127, 0, 0, 1])
-ip.toString(new Buffer([127, 0, 0, 1])) // 127.0.0.1
-ip.fromPrefixLen(24) // 255.255.255.0
-ip.mask('192.168.1.134', '255.255.255.0') // 192.168.1.0
-ip.cidr('192.168.1.134/26') // 192.168.1.128
-ip.not('255.255.255.0') // 0.0.0.255
-ip.or('192.168.1.134', '0.0.0.255') // 192.168.1.255
-ip.isPrivate('127.0.0.1') // true
-ip.isV4Format('127.0.0.1'); // true
-ip.isV6Format('::ffff:127.0.0.1'); // true
-
-// operate on buffers in-place
-var buf = new Buffer(128);
-var offset = 64;
-ip.toBuffer('127.0.0.1', buf, offset);  // [127, 0, 0, 1] at offset 64
-ip.toString(buf, offset, 4);            // '127.0.0.1'
-
-// subnet information
-ip.subnet('192.168.1.134', '255.255.255.192')
-// { networkAddress: '192.168.1.128',
-//   firstAddress: '192.168.1.129',
-//   lastAddress: '192.168.1.190',
-//   broadcastAddress: '192.168.1.191',
-//   subnetMask: '255.255.255.192',
-//   subnetMaskLength: 26,
-//   numHosts: 62,
-//   length: 64,
-//   contains: function(addr){...} }
-ip.cidrSubnet('192.168.1.134/26')
-// Same as previous.
-
-// range checking
-ip.cidrSubnet('192.168.1.134/26').contains('192.168.1.190') // true
-
-
-// ipv4 long conversion
-ip.toLong('127.0.0.1'); // 2130706433
-ip.fromLong(2130706433); // '127.0.0.1'
-```
-
-### License
-
-This software is licensed under the MIT License.
-
-Copyright Fedor Indutny, 2012.
-
-Permission is hereby granted, free of charge, to any person obtaining a
-copy of this software and associated documentation files (the
-"Software"), to deal in the Software without restriction, including
-without limitation the rights to use, copy, modify, merge, publish,
-distribute, sublicense, and/or sell copies of the Software, and to permit
-persons to whom the Software is furnished to do so, subject to the
-following conditions:
-
-The above copyright notice and this permission notice shall be included
-in all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
-OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN
-NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
-DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
-OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
-USE OR OTHER DEALINGS IN THE SOFTWARE.
 ~~~
 
 # [ipaddr.js@1.9.1](https://github.com/whitequark/ipaddr.js)
@@ -38653,7 +38648,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [react-native@0.73.4](https://github.com/facebook/react-native)
+# [react-native@0.73.6](https://github.com/facebook/react-native)
 
 ~~~
 MIT License
