@@ -10178,6 +10178,32 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
+# [ajv@8.11.0](https://github.com/ajv-validator/ajv)
+
+~~~
+The MIT License (MIT)
+
+Copyright (c) 2015-2021 Evgeny Poberezkin
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+~~~
+
 # [anser@1.4.10](https://github.com/IonicaBizau/anser)
 
 ~~~
@@ -18185,6 +18211,187 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
+# [expo-dev-client@3.3.11](https://github.com/expo/expo)
+
+~~~
+<p>
+  <a href="https://docs.expo.dev/develop/development-builds/introduction/">
+    <img
+      src="../../.github/resources/expo-dev-client.svg"
+      alt="expo-dev-client"
+      height="64" />
+  </a>
+</p>
+
+`expo-dev-client` is an npm package installable in any Expo or React Native project. Once installed, Debug builds of your application will gain an extensible debug menu and the ability to load projects from Expo CLI. Release builds of your application will not change other than the addition of a few header files. Your debug builds can be shared with anyone on your team who needs to work on or review your application. Your team can develop the JavaScript portion of your application with expo-cli and your custom client without waiting for your native code to build until the
+next time you need to upgrade, install a new module, or otherwise change the native code in your project.
+
+## Documentation
+
+You can find more information in the [Expo documentation](https://docs.expo.dev/develop/development-builds/introduction).
+
+## Issues
+
+If you encounter any issues using this package in your project, please [report your issue here](https://github.com/expo/expo/issues/new?template=dev_client_bug_report.yml). 
+
+## Contributing
+
+Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
+~~~
+
+# [expo-dev-launcher@3.6.9](https://github.com/expo/expo)
+
+~~~
+# expo-dev-launcher
+
+`expo-dev-launcher` is an npm package installable in any Expo or React Native project. Once installed, any Debug builds of your application will gain the ability to load projects from Expo CLI. Release builds of your application will not change other than the addition of a few header files. This package is intended to be included in your project through [`expo-dev-client`](https://docs.expo.dev/clients/introduction/).
+
+## Documentation
+
+You can find more information in the [Expo documentation](https://docs.expo.dev/develop/development-builds/introduction).
+
+## Contributing
+
+The `expo-dev-launcher` repository consists of two different parts, the exported package, which includes the native functions, located in the `android`, `ios` and `src` folders and the Dev Launcher interface, located under the `bundle` folder.
+
+Local development is usually done through `bare-expo`.
+
+To use `dev-client` when running `bare-expo` on Android, open [MainApplication.java](/apps/bare-expo/android/app/src/main/java/dev/expo/payments/MainApplication.java) and set the `USE_DEV_CLIENT` value to `true`.
+
+```diff
+- static final boolean USE_DEV_CLIENT = false;
++ static final boolean USE_DEV_CLIENT = true;
+```
+
+To use `dev-client` when running `bare-expo` on iOS, open [AppDelegate.mm](/apps/bare-expo/ios/BareExpo/AppDelegate.mm) and set the `USE_DEV_CLIENT` value to `YES`.
+
+```diff
+- BOOL useDevClient = NO;
++ BOOL useDevClient = YES;
+```
+
+### Making JavaScript changes inside the `bundle` folder
+
+To update the JavaScript code inside the `bundle` folder, you need to run the `dev-launcher` bundler locally.
+
+1. Navigate to the `dev-launcher` package: `cd packages/expo-dev-launcher`
+2. Start the Metro bundler: `yarn start`
+3. Adjust the dev-launcher URL to point to your local bundler
+
+<details>
+
+#### On Android
+
+Open [DevLauncherController.kt](/packages/expo-dev-launcher/android/src/debug/java/expo/modules/devlauncher/DevLauncherController.kt) and update the `DEV_LAUNCHER_HOST` value to your bundler URL.
+
+E.g.
+
+```diff
+- private val DEV_LAUNCHER_HOST: String? = null
++ private val DEV_LAUNCHER_HOST: String? = "10.0.2.2:8090";
+```
+
+#### On iOS
+
+3.1. Open another terminal window and navigate to the `ios` folder inside `bare-expo`
+
+3.2. Export the `EX_DEV_LAUNCHER_URL` variable in your shell before running `pod install`.
+
+E.g.
+
+```
+export EX_DEV_LAUNCHER_URL=http://localhost:8090
+```
+
+This will cause the controller to see if the `expo-launcher` packager is running, and if so, use that instead of the prebuilt bundle.
+
+3.3. Run `pod install`
+
+</details>
+
+4. Recompile `bare-expo`
+5. Play with your changes on a simulator or device
+6. Once you've made all the necessary changes run `yarn bundle` to update the embedded bundle
+~~~
+
+# [expo-dev-menu-interface@1.7.2](https://github.com/expo/expo)
+
+~~~
+# expo-dev-menu-interface
+
+Interface for `expo-dev-menu`.
+
+# Installation in managed Expo projects
+
+For [managed](https://docs.expo.dev/archive/managed-vs-bare/) Expo projects, please follow the installation instructions in the [API documentation for the latest stable release](#api-documentation). If you follow the link and there is no documentation available then this library is not yet usable within managed projects &mdash; it is likely to be included in an upcoming Expo SDK release.
+
+# Installation in bare React Native projects
+
+For bare React Native projects, you must ensure that you have [installed and configured the `expo` package](https://docs.expo.dev/bare/installing-expo-modules/) before continuing.
+
+### Add the package to your npm dependencies
+
+```
+npm install expo-dev-menu-interface
+```
+
+# Contributing
+
+Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
+~~~
+
+# [expo-dev-menu@4.5.8](https://github.com/expo/expo)
+
+~~~
+# 📦 expo-dev-menu
+
+Expo/React Native module to add developer menu to Debug builds of your application. This package is intended to be included in your project through [`expo-dev-client`](https://docs.expo.dev/develop/development-builds/introduction/#what-is-an-expo-dev-client).
+
+## Documentation
+
+You can find more information in the [Expo documentation](https://docs.expo.dev/develop/development-builds/introduction).
+
+## Contributing
+
+The `expo-dev-menu` repository consists of two different parts, the exported package, which includes the native functions, located in the `android`, `ios` and `src` folders and the Dev Menu interface, located under the `app` folder.
+
+Local development is usually done through [`bare-expo`](/apps/bare-expo).
+
+First, make sure to `yarn` and `yarn start` in `expo-dev-menu` which will add the port for the dev menu packager to [`dev-menu-packager-host`](./assets/dev-menu-packager-host`). This is bundled into the native code in `bare-expo` so need to be done first.
+
+To use `dev-client` when running `bare-expo` on Android, open [MainApplication.java](/apps/bare-expo/android/app/src/main/java/dev/expo/payments/MainApplication.java) and set the `USE_DEV_CLIENT` value to `true`.
+
+```diff
+- static final boolean USE_DEV_CLIENT = false;
++ static final boolean USE_DEV_CLIENT = true;
+```
+
+To use `dev-client` when running `bare-expo` on iOS, open [AppDelegate.mm](/apps/bare-expo/ios/BareExpo/AppDelegate.mm) and set the `USE_DEV_CLIENT` value to `YES`.
+
+```diff
+- BOOL useDevClient = NO;
++ BOOL useDevClient = YES;
+```
+
+Then build the native apps with `npx pod-install && yarn ios` or `yarn android`.
+
+### Making JavaScript changes inside the `app` folder
+
+To update the JavaScript code inside the `app` folder, you need to run the `dev-menu` bundler locally.
+
+1. Navigate to the `dev-menu` package: `cd packages/expo-dev-menu`
+2. Start the Metro bundler: `yarn start`
+3. To use your local bundler on Android, open [DevMenuHost.java](/packages/expo-dev-menu/android/src/debug/java/expo/modules/devmenu/DevMenuHost.kt) and set `getUseDeveloperSupport` to `true`.
+
+```diff
+- override fun getUseDeveloperSupport() = false
++ override fun getUseDeveloperSupport() = true
+```
+
+4. Play with your changes on a simulator or device through `bare-expo`
+5. Once you've made all the necessary changes run `yarn bundle:prod:ios && yarn bundle:prod:android` to update the embedded bundle
+~~~
+
 # [expo-device@5.9.3](https://github.com/expo/expo)
 
 ~~~
@@ -18561,6 +18768,18 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
+# [expo-json-utils@0.12.3](https://github.com/expo/expo)
+
+~~~
+# expo-json-utils
+
+Utilities for reading NSDictionaries (iOS) and JSONObjects (Android).
+
+## Contributing
+
+Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
+~~~
+
 # [expo-keep-awake@12.8.2](https://github.com/expo/expo)
 
 ~~~
@@ -18695,6 +18914,18 @@ Run `npx pod-install` after installing the npm package.
 No additional set up necessary.
 
 # Contributing
+
+Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
+~~~
+
+# [expo-manifests@0.13.2](https://github.com/expo/expo)
+
+~~~
+# expo-manifests
+
+Code to parse and use Expo and Expo Updates manifests.
+
+## Contributing
 
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
@@ -21058,6 +21289,24 @@ No additional set up necessary.
 # Contributing
 
 Contributions are welcome! Please refer to the guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
+~~~
+
+# [expo-updates-interface@0.15.3](https://github.com/expo/expo)
+
+~~~
+# expo-updates-interface
+
+Native interface for modules that optionally depend on expo-updates, e.g. expo-dev-launcher.
+
+## API documentation
+
+## Installation in managed Expo projects
+
+## Installation in bare React Native projects
+
+## Contributing
+
+Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
 # [expo-web-browser@12.8.2](https://github.com/expo/expo)
@@ -25446,6 +25695,32 @@ SOFTWARE.
 ~~~
 
 # [json-schema-traverse@0.4.1](https://github.com/epoberezkin/json-schema-traverse)
+
+~~~
+MIT License
+
+Copyright (c) 2017 Evgeny Poberezkin
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+~~~
+
+# [json-schema-traverse@1.0.0](https://github.com/epoberezkin/json-schema-traverse)
 
 ~~~
 MIT License
@@ -38395,18 +38670,6 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-~~~
-
-# [react-native-quick-sqlite@8.0.4](https://github.com/margelo/react-native-quick-sqlite)
-
-~~~
-Copyright 2021 Oscar Franco
-
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ~~~
 
 # [react-native-responsive-linechart@5.7.1](https://github.com/N1ghtly/react-native-responsive-linechart)
