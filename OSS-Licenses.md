@@ -18968,7 +18968,7 @@ npm install expo-modules-autolinking
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-modules-core@1.11.12](https://github.com/expo/expo)
+# [expo-modules-core@1.11.13](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -21355,7 +21355,7 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo@50.0.14](https://github.com/expo/expo)
+# [expo@50.0.15](https://github.com/expo/expo)
 
 ~~~
 # expo
