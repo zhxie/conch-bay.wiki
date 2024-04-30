@@ -1,3 +1,5 @@
+*See the [raw](https://github.com/zhxie/conch-bay/wiki/OSS-Licenses.md) file if the page does not render.*
+
 # [@0no-co/graphql.web@1.0.0](https://github.com/0no-co/graphql.web)
 
 ~~~
