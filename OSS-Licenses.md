@@ -4828,7 +4828,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ~~~
 
-# [@expo/cli@0.18.10](https://github.com/expo/expo)
+# [@expo/cli@0.18.11](https://github.com/expo/expo)
 
 ~~~
 <!-- Title -->
@@ -11147,7 +11147,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [babel-preset-expo@11.0.5](https://github.com/expo/expo)
+# [babel-preset-expo@11.0.6](https://github.com/expo/expo)
 
 ~~~
 # babel-preset-expo
@@ -17844,7 +17844,7 @@ This module requires permissions to interact with the filesystem and create resu
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-font@12.0.4](https://github.com/expo/expo)
+# [expo-font@12.0.5](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -20585,7 +20585,7 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo@51.0.2](https://github.com/expo/expo)
+# [expo@51.0.5](https://github.com/expo/expo)
 
 ~~~
 # expo
