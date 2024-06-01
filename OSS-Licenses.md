@@ -18575,7 +18575,7 @@ You can read more about the scripts and libraries used in the examples above in 
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-notifications@0.28.4](https://github.com/expo/expo)
+# [expo-notifications@0.28.5](https://github.com/expo/expo)
 
 ~~~
 <p>
