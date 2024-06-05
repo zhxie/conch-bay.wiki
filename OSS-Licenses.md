@@ -3191,7 +3191,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ~~~
 
-# [@expo/cli@0.18.14](https://github.com/expo/expo)
+# [@expo/cli@0.18.15](https://github.com/expo/expo)
 
 ~~~
 <!-- Title -->
@@ -3945,7 +3945,7 @@ SOFTWARE.
 Forked from this [repo](https://github.com/TooTallNate/plist.js).
 ~~~
 
-# [@expo/prebuild-config@7.0.3](https://github.com/expo/expo)
+# [@expo/prebuild-config@7.0.5](https://github.com/expo/expo)
 
 ~~~
 The MIT License (MIT)
@@ -9465,7 +9465,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [babel-preset-expo@11.0.6](https://github.com/expo/expo)
+# [babel-preset-expo@11.0.7](https://github.com/expo/expo)
 
 ~~~
 # babel-preset-expo
@@ -14976,7 +14976,7 @@ npx expo install expo-application
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-asset@10.0.6](https://github.com/expo/expo)
+# [expo-asset@10.0.7](https://github.com/expo/expo)
 
 ~~~
 # expo-asset
@@ -15628,7 +15628,7 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-image@1.12.9](https://github.com/expo/expo)
+# [expo-image@1.12.10](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -15936,7 +15936,7 @@ npm install expo-modules-autolinking
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-modules-core@1.12.12](https://github.com/expo/expo)
+# [expo-modules-core@1.12.13](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -16039,7 +16039,7 @@ You can read more about the scripts and libraries used in the examples above in 
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-notifications@0.28.5](https://github.com/expo/expo)
+# [expo-notifications@0.28.7](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -18186,7 +18186,7 @@ No additional setup necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-system-ui@3.0.4](https://github.com/expo/expo)
+# [expo-system-ui@3.0.5](https://github.com/expo/expo)
 
 ~~~
 # expo-system-ui
@@ -18323,7 +18323,7 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo@51.0.9](https://github.com/expo/expo)
+# [expo@51.0.10](https://github.com/expo/expo)
 
 ~~~
 # expo
