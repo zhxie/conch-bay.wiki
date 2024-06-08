@@ -3191,7 +3191,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ~~~
 
-# [@expo/cli@0.18.15](https://github.com/expo/expo)
+# [@expo/cli@0.18.16](https://github.com/expo/expo)
 
 ~~~
 <!-- Title -->
@@ -3945,7 +3945,7 @@ SOFTWARE.
 Forked from this [repo](https://github.com/TooTallNate/plist.js).
 ~~~
 
-# [@expo/prebuild-config@7.0.5](https://github.com/expo/expo)
+# [@expo/prebuild-config@7.0.6](https://github.com/expo/expo)
 
 ~~~
 The MIT License (MIT)
@@ -5511,7 +5511,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-clean@13.6.6](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-clean@13.6.8](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -5537,7 +5537,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-config@13.6.6](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-config@13.6.8](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -5563,7 +5563,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-debugger-ui@13.6.6](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-debugger-ui@13.6.8](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -5589,7 +5589,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-doctor@13.6.6](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-doctor@13.6.8](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -5615,7 +5615,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-hermes@13.6.6](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-hermes@13.6.8](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -5641,7 +5641,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-platform-android@13.6.6](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-platform-android@13.6.8](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -5667,7 +5667,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-platform-apple@13.6.6](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-platform-apple@13.6.8](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -5693,7 +5693,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-platform-ios@13.6.6](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-platform-ios@13.6.8](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -5719,7 +5719,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-server-api@13.6.6](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-server-api@13.6.8](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -5745,7 +5745,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-tools@13.6.6](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-tools@13.6.8](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -5771,7 +5771,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-types@13.6.6](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-types@13.6.8](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -5797,7 +5797,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli@13.6.6](https://github.com/react-native-community/cli)
+# [@react-native-community/cli@13.6.8](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -5895,7 +5895,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native/assets-registry@0.74.83](https://github.com/facebook/react-native)
+# [@react-native/assets-registry@0.74.84](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/assets-registry
@@ -5921,7 +5921,7 @@ To run the tests in this package, run the following commands from the React Nati
 2. `yarn jest packages/assets`.
 ~~~
 
-# [@react-native/babel-plugin-codegen@0.74.83](https://github.com/facebook/react-native)
+# [@react-native/babel-plugin-codegen@0.74.84](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/babel-plugin-codegen
@@ -5947,7 +5947,7 @@ To run the tests in this package, run the following commands from the React Nati
 2. `yarn jest packages/babel-plugin-codegen`.
 ~~~
 
-# [@react-native/babel-preset@0.74.83](https://github.com/facebook/react-native)
+# [@react-native/babel-preset@0.74.84](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/babel-preset
@@ -5993,7 +5993,7 @@ You can further customize your Babel configuration by specifying plugins and oth
 If you get stuck configuring Babel, please ask a question on Stack Overflow or find a consultant for help. If you discover a bug, please open up an issue.
 ~~~
 
-# [@react-native/codegen@0.74.83](https://github.com/facebook/react-native)
+# [@react-native/codegen@0.74.84](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/codegen
@@ -6019,7 +6019,7 @@ To run the tests in this package, run the following commands from the React Nati
 2. `yarn jest packages/react-native-codegen`.
 ~~~
 
-# [@react-native/community-cli-plugin@0.74.83](https://github.com/facebook/react-native)
+# [@react-native/community-cli-plugin@0.74.84](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/community-cli-plugin
@@ -6116,7 +6116,7 @@ Accepts all options supported by [`bundle`](#bundle) and the following:
 Changes to this package can be made locally and tested against the `rn-tester` app, per the [Contributing guide](https://reactnative.dev/contributing/overview#contributing-code). During development, this package is automatically run from source with no build step.
 ~~~
 
-# [@react-native/debugger-frontend@0.74.83](https://github.com/facebook/react-native)
+# [@react-native/debugger-frontend@0.74.84](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/debugger-frontend
@@ -6158,7 +6158,7 @@ node scripts/debugger-frontend/sync-and-build --branch 0.73-stable
 By default, this will clone and build from [facebookexperimental/rn-chrome-devtools-frontend](https://github.com/facebookexperimental/rn-chrome-devtools-frontend).
 ~~~
 
-# [@react-native/dev-middleware@0.74.83](https://github.com/facebook/react-native)
+# [@react-native/dev-middleware@0.74.84](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/dev-middleware
@@ -6252,7 +6252,7 @@ WebSocket handler that proxies CDP messages to/from the corresponding device.
 Changes to this package can be made locally and tested against the `rn-tester` app, per the [Contributing guide](https://reactnative.dev/contributing/overview#contributing-code). During development, this package is automatically run from source with no build step.
 ~~~
 
-# [@react-native/gradle-plugin@0.74.83](https://github.com/facebook/react-native)
+# [@react-native/gradle-plugin@0.74.84](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/gradle-plugin
@@ -6280,7 +6280,7 @@ To run the tests in this package, run the following commands from the React Nati
 2. `yarn jest packages/react-native-gradle-plugin`.
 ~~~
 
-# [@react-native/js-polyfills@0.74.83](https://github.com/facebook/react-native)
+# [@react-native/js-polyfills@0.74.84](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/js-polyfills
@@ -6306,13 +6306,13 @@ To run the tests in this package, run the following commands from the React Nati
 2. `yarn jest packages/polyfills`.
 ~~~
 
-# [@react-native/metro-babel-transformer@0.74.83](https://github.com/facebook/react-native)
+# [@react-native/metro-babel-transformer@0.74.84](https://github.com/facebook/react-native)
 
 ~~~
 
 ~~~
 
-# [@react-native/normalize-colors@0.74.83](https://github.com/facebook/react-native)
+# [@react-native/normalize-colors@0.74.84](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/normalize-colors
@@ -6338,7 +6338,7 @@ To run the tests in this package, run the following commands from the React Nati
 2. `yarn jest packages/normalize-color`.
 ~~~
 
-# [@react-native/virtualized-lists@0.74.83](https://github.com/facebook/react-native)
+# [@react-native/virtualized-lists@0.74.84](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/virtualized-lists
@@ -9465,7 +9465,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [babel-preset-expo@11.0.7](https://github.com/expo/expo)
+# [babel-preset-expo@11.0.8](https://github.com/expo/expo)
 
 ~~~
 # babel-preset-expo
@@ -14976,7 +14976,7 @@ npx expo install expo-application
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-asset@10.0.7](https://github.com/expo/expo)
+# [expo-asset@10.0.8](https://github.com/expo/expo)
 
 ~~~
 # expo-asset
@@ -15582,7 +15582,7 @@ This module requires permissions to interact with the filesystem and create resu
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-font@12.0.6](https://github.com/expo/expo)
+# [expo-font@12.0.7](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -15628,7 +15628,7 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-image@1.12.10](https://github.com/expo/expo)
+# [expo-image@1.12.11](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -15936,7 +15936,7 @@ npm install expo-modules-autolinking
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-modules-core@1.12.13](https://github.com/expo/expo)
+# [expo-modules-core@1.12.14](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -18186,7 +18186,7 @@ No additional setup necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-system-ui@3.0.5](https://github.com/expo/expo)
+# [expo-system-ui@3.0.6](https://github.com/expo/expo)
 
 ~~~
 # expo-system-ui
@@ -18323,7 +18323,7 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo@51.0.10](https://github.com/expo/expo)
+# [expo@51.0.11](https://github.com/expo/expo)
 
 ~~~
 # expo
@@ -37015,7 +37015,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [react-native@0.74.1](https://github.com/facebook/react-native)
+# [react-native@0.74.2](https://github.com/facebook/react-native)
 
 ~~~
 MIT License
