@@ -3191,7 +3191,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ~~~
 
-# [@expo/cli@0.18.16](https://github.com/expo/expo)
+# [@expo/cli@0.18.19](https://github.com/expo/expo)
 
 ~~~
 <!-- Title -->
@@ -3828,33 +3828,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@expo/metro-config@0.18.3](https://github.com/expo/expo)
-
-~~~
-The MIT License (MIT)
-
-Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-~~~
-
-# [@expo/metro-config@0.18.4](https://github.com/expo/expo)
+# [@expo/metro-config@0.18.7](https://github.com/expo/expo)
 
 ~~~
 The MIT License (MIT)
@@ -9465,7 +9439,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [babel-preset-expo@11.0.8](https://github.com/expo/expo)
+# [babel-preset-expo@11.0.10](https://github.com/expo/expo)
 
 ~~~
 # babel-preset-expo
@@ -9957,6 +9931,75 @@ By having only a single instance of these functions around, it's possible to do 
 ###And why is this a separate module?
 
 I'm trying to modularize `CSSselect` and most modules depend on these functions. IMHO, having a separate module is the easiest solution to this problem.
+~~~
+
+# [bplist-creator@0.0.7](https://github.com/nearinfinity/node-bplist-creator)
+
+~~~
+bplist-parser
+=============
+
+Binary Mac OS X Plist (property list) creator.
+
+## Installation
+
+```bash
+$ npm install bplist-creator
+```
+
+## Quick Examples
+
+```javascript
+var bplist = require('bplist-creator');
+
+var buffer = bplist({
+  key1: [1, 2, 3]
+});
+```
+
+## Real/Double/Float handling
+
+Javascript don't have different types for `1` and `1.0`. This package
+will automatically store numbers as the appropriate type, but can't
+detect floats that is also integers.
+
+If you need to force a value to be written with the `real` type pass
+an instance of `Real`.
+
+```javascript
+var buffer = bplist({
+  backgroundRed: new bplist.Real(1),
+  backgroundGreen: new bplist.Real(0),
+  backgroundBlue: new bplist.Real(0)
+});
+```
+
+In `xml` the corresponding tags is `<integer>` and `<real>`.
+
+## License
+
+(The MIT License)
+
+Copyright (c) 2012 Near Infinity Corporation
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ~~~
 
 # [bplist-creator@0.1.0](https://github.com/nearinfinity/node-bplist-creator)
@@ -14976,7 +15019,7 @@ npx expo install expo-application
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-asset@10.0.8](https://github.com/expo/expo)
+# [expo-asset@10.0.9](https://github.com/expo/expo)
 
 ~~~
 # expo-asset
@@ -15221,7 +15264,7 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-dev-client@4.0.15](https://github.com/expo/expo)
+# [expo-dev-client@4.0.18](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -15254,7 +15297,7 @@ If you encounter any issues using this package in your project, please [report y
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-dev-launcher@4.0.16](https://github.com/expo/expo)
+# [expo-dev-launcher@4.0.20](https://github.com/expo/expo)
 
 ~~~
 # expo-dev-launcher
@@ -15355,7 +15398,7 @@ npm install expo-dev-menu-interface
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-dev-menu@5.0.14](https://github.com/expo/expo)
+# [expo-dev-menu@5.0.15](https://github.com/expo/expo)
 
 ~~~
 # 📦 expo-dev-menu
@@ -15471,7 +15514,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [expo-document-picker@12.0.1](https://github.com/expo/expo)
+# [expo-document-picker@12.0.2](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -15628,7 +15671,7 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-image@1.12.11](https://github.com/expo/expo)
+# [expo-image@1.12.12](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -15936,7 +15979,7 @@ npm install expo-modules-autolinking
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-modules-core@1.12.14](https://github.com/expo/expo)
+# [expo-modules-core@1.12.15](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -16039,7 +16082,7 @@ You can read more about the scripts and libraries used in the examples above in 
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-notifications@0.28.7](https://github.com/expo/expo)
+# [expo-notifications@0.28.9](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -18323,7 +18366,7 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo@51.0.11](https://github.com/expo/expo)
+# [expo@51.0.14](https://github.com/expo/expo)
 
 ~~~
 # expo
