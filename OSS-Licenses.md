@@ -394,6 +394,33 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ~~~
 
+# [@babel/generator@7.2.0](https://github.com/babel/babel/tree/master/packages/babel-generator)
+
+~~~
+MIT License
+
+Copyright (c) 2014-2018 Sebastian McKenzie and other contributors
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+~~~
+
 # [@babel/generator@7.24.6](https://github.com/babel/babel)
 
 ~~~
@@ -1312,33 +1339,6 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ~~~
 
-# [@babel/helper-string-parser@7.19.4](https://github.com/babel/babel)
-
-~~~
-MIT License
-
-Copyright (c) 2014-present Sebastian McKenzie and other contributors
-
-Permission is hereby granted, free of charge, to any person obtaining
-a copy of this software and associated documentation files (the
-"Software"), to deal in the Software without restriction, including
-without limitation the rights to use, copy, modify, merge, publish,
-distribute, sublicense, and/or sell copies of the Software, and to
-permit persons to whom the Software is furnished to do so, subject to
-the following conditions:
-
-The above copyright notice and this permission notice shall be
-included in all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
-NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
-LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
-OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
-WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-~~~
-
 # [@babel/helper-string-parser@7.24.6](https://github.com/babel/babel)
 
 ~~~
@@ -1393,7 +1393,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ~~~
 
-# [@babel/helper-validator-identifier@7.19.1](https://github.com/babel/babel)
+# [@babel/helper-string-parser@7.24.8](https://github.com/babel/babel)
 
 ~~~
 MIT License
@@ -3763,6 +3763,33 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ~~~
 
+# [@babel/types@7.24.9](https://github.com/babel/babel)
+
+~~~
+MIT License
+
+Copyright (c) 2014-present Sebastian McKenzie and other contributors
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+~~~
+
 # [@egjs/hammerjs@2.0.17](https://github.com/naver/hammer.js)
 
 ~~~
@@ -4106,7 +4133,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ~~~
 
-# [@expo/cli@0.18.19](https://github.com/expo/expo)
+# [@expo/cli@0.18.25](https://github.com/expo/expo)
 
 ~~~
 <!-- Title -->
@@ -4333,7 +4360,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@expo/config@9.0.1](https://github.com/expo/expo)
+# [@expo/config@9.0.2](https://github.com/expo/expo)
 
 ~~~
 The MIT License (MIT)
@@ -4359,7 +4386,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@expo/config@9.0.2](https://github.com/expo/expo)
+# [@expo/config@9.0.3](https://github.com/expo/expo)
 
 ~~~
 The MIT License (MIT)
@@ -4769,6 +4796,32 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
+# [@expo/metro-config@0.18.8](https://github.com/expo/expo)
+
+~~~
+The MIT License (MIT)
+
+Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+~~~
+
 # [@expo/osascript@2.1.2](https://github.com/expo/expo)
 
 ~~~
@@ -4834,7 +4887,7 @@ SOFTWARE.
 Forked from this [repo](https://github.com/TooTallNate/plist.js).
 ~~~
 
-# [@expo/prebuild-config@7.0.6](https://github.com/expo/expo)
+# [@expo/prebuild-config@7.0.8](https://github.com/expo/expo)
 
 ~~~
 The MIT License (MIT)
@@ -5899,6 +5952,32 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
+# [@jest/types@24.9.0](https://github.com/facebook/jest)
+
+~~~
+MIT License
+
+Copyright (c) Facebook, Inc. and its affiliates.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+~~~
+
 # [@jest/types@26.6.2](https://github.com/facebook/jest)
 
 ~~~
@@ -6452,7 +6531,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-clean@13.6.8](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-clean@13.6.9](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -6478,7 +6557,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-config@13.6.8](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-config@13.6.9](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -6504,7 +6583,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-debugger-ui@13.6.8](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-debugger-ui@13.6.9](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -6530,7 +6609,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-doctor@13.6.8](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-doctor@13.6.9](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -6556,7 +6635,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-hermes@13.6.8](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-hermes@13.6.9](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -6582,7 +6661,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-platform-android@13.6.8](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-platform-android@13.6.9](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -6608,7 +6687,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-platform-apple@13.6.8](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-platform-apple@13.6.9](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -6634,7 +6713,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-platform-ios@13.6.8](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-platform-ios@13.6.9](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -6660,7 +6739,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-server-api@13.6.8](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-server-api@13.6.9](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -6686,7 +6765,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-tools@13.6.8](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-tools@13.6.9](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -6712,7 +6791,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli-types@13.6.8](https://github.com/react-native-community/cli)
+# [@react-native-community/cli-types@13.6.9](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -6738,7 +6817,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native-community/cli@13.6.8](https://github.com/react-native-community/cli)
+# [@react-native-community/cli@13.6.9](https://github.com/react-native-community/cli)
 
 ~~~
 MIT License
@@ -6836,7 +6915,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native/assets-registry@0.74.84](https://github.com/facebook/react-native)
+# [@react-native/assets-registry@0.74.85](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/assets-registry
@@ -6862,7 +6941,7 @@ To run the tests in this package, run the following commands from the React Nati
 2. `yarn jest packages/assets`.
 ~~~
 
-# [@react-native/babel-plugin-codegen@0.74.84](https://github.com/facebook/react-native)
+# [@react-native/babel-plugin-codegen@0.74.85](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/babel-plugin-codegen
@@ -6888,7 +6967,7 @@ To run the tests in this package, run the following commands from the React Nati
 2. `yarn jest packages/babel-plugin-codegen`.
 ~~~
 
-# [@react-native/babel-preset@0.74.84](https://github.com/facebook/react-native)
+# [@react-native/babel-preset@0.74.85](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/babel-preset
@@ -6934,7 +7013,7 @@ You can further customize your Babel configuration by specifying plugins and oth
 If you get stuck configuring Babel, please ask a question on Stack Overflow or find a consultant for help. If you discover a bug, please open up an issue.
 ~~~
 
-# [@react-native/codegen@0.74.84](https://github.com/facebook/react-native)
+# [@react-native/codegen@0.74.85](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/codegen
@@ -6960,7 +7039,7 @@ To run the tests in this package, run the following commands from the React Nati
 2. `yarn jest packages/react-native-codegen`.
 ~~~
 
-# [@react-native/community-cli-plugin@0.74.84](https://github.com/facebook/react-native)
+# [@react-native/community-cli-plugin@0.74.85](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/community-cli-plugin
@@ -7057,7 +7136,7 @@ Accepts all options supported by [`bundle`](#bundle) and the following:
 Changes to this package can be made locally and tested against the `rn-tester` app, per the [Contributing guide](https://reactnative.dev/contributing/overview#contributing-code). During development, this package is automatically run from source with no build step.
 ~~~
 
-# [@react-native/debugger-frontend@0.74.84](https://github.com/facebook/react-native)
+# [@react-native/debugger-frontend@0.74.85](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/debugger-frontend
@@ -7099,7 +7178,7 @@ node scripts/debugger-frontend/sync-and-build --branch 0.73-stable
 By default, this will clone and build from [facebookexperimental/rn-chrome-devtools-frontend](https://github.com/facebookexperimental/rn-chrome-devtools-frontend).
 ~~~
 
-# [@react-native/dev-middleware@0.74.84](https://github.com/facebook/react-native)
+# [@react-native/dev-middleware@0.74.85](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/dev-middleware
@@ -7193,7 +7272,7 @@ WebSocket handler that proxies CDP messages to/from the corresponding device.
 Changes to this package can be made locally and tested against the `rn-tester` app, per the [Contributing guide](https://reactnative.dev/contributing/overview#contributing-code). During development, this package is automatically run from source with no build step.
 ~~~
 
-# [@react-native/gradle-plugin@0.74.84](https://github.com/facebook/react-native)
+# [@react-native/gradle-plugin@0.74.85](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/gradle-plugin
@@ -7221,7 +7300,7 @@ To run the tests in this package, run the following commands from the React Nati
 2. `yarn jest packages/react-native-gradle-plugin`.
 ~~~
 
-# [@react-native/js-polyfills@0.74.84](https://github.com/facebook/react-native)
+# [@react-native/js-polyfills@0.74.85](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/js-polyfills
@@ -7247,13 +7326,13 @@ To run the tests in this package, run the following commands from the React Nati
 2. `yarn jest packages/polyfills`.
 ~~~
 
-# [@react-native/metro-babel-transformer@0.74.84](https://github.com/facebook/react-native)
+# [@react-native/metro-babel-transformer@0.74.85](https://github.com/facebook/react-native)
 
 ~~~
 
 ~~~
 
-# [@react-native/normalize-colors@0.74.84](https://github.com/facebook/react-native)
+# [@react-native/normalize-colors@0.74.85](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/normalize-colors
@@ -7279,7 +7358,7 @@ To run the tests in this package, run the following commands from the React Nati
 2. `yarn jest packages/normalize-color`.
 ~~~
 
-# [@react-native/virtualized-lists@0.74.84](https://github.com/facebook/react-native)
+# [@react-native/virtualized-lists@0.74.85](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/virtualized-lists
@@ -8032,6 +8111,32 @@ MIT License
     SOFTWARE
 ~~~
 
+# [@types/istanbul-reports@1.1.2](https://github.com/DefinitelyTyped/DefinitelyTyped)
+
+~~~
+MIT License
+
+    Copyright (c) Microsoft Corporation.
+
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction, including without limitation the rights
+    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in all
+    copies or substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+    SOFTWARE
+~~~
+
 # [@types/istanbul-reports@3.0.4](https://github.com/DefinitelyTyped/DefinitelyTyped)
 
 ~~~
@@ -8293,6 +8398,32 @@ MIT License
 ~~~
 
 # [@types/yargs-parser@21.0.3](https://github.com/DefinitelyTyped/DefinitelyTyped)
+
+~~~
+MIT License
+
+    Copyright (c) Microsoft Corporation.
+
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction, including without limitation the rights
+    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in all
+    copies or substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+    SOFTWARE
+~~~
+
+# [@types/yargs@13.0.12](https://github.com/DefinitelyTyped/DefinitelyTyped)
 
 ~~~
 MIT License
@@ -10354,6 +10485,16 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ~~~
 
+# [babel-plugin-react-compiler@0.0.0-experimental-696af53-20240625]()
+
+~~~
+# babel-plugin-react-compiler
+
+React Compiler is a compiler that optimizes React applications, ensuring that only the minimal parts of components and hooks will re-render when state changes. The compiler also validates that components and hooks follow the Rules of React.
+
+This package contains the React Compiler Babel plugin use in projects that make use of Babel. You can find instructions for using this plugin here: https://react.dev/learn/react-compiler
+~~~
+
 # [babel-plugin-react-native-web@0.19.12](https://github.com/necolas/react-native-web)
 
 ~~~
@@ -10406,7 +10547,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [babel-preset-expo@11.0.10](https://github.com/expo/expo)
+# [babel-preset-expo@11.0.12](https://github.com/expo/expo)
 
 ~~~
 # babel-preset-expo
@@ -10452,6 +10593,24 @@ If the `bundler` is not defined, it will default to checking if a `babel-loader`
 [webpack]: https://webpack.js.org/
 
 ## Options
+
+### `react-compiler`
+
+Settings to pass to `babel-plugin-react-compiler`. Set as `false` to disable the plugin. As of SDK 51, you must also enable `experiments.reactCompiler: true` in the `app.json`.
+
+```js
+[
+  'babel-preset-expo',
+  {
+    'react-compiler': {
+      sources: (filename) => {
+        // Match file names to include in the React Compiler.
+        return filename.includes('src/path/to/dir');
+      },
+    },
+  },
+];
+```
 
 ### `minifyTypeofWindow`
 
@@ -15986,7 +16145,7 @@ npx expo install expo-application
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-asset@10.0.9](https://github.com/expo/expo)
+# [expo-asset@10.0.10](https://github.com/expo/expo)
 
 ~~~
 # expo-asset
@@ -16231,7 +16390,7 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-dev-client@4.0.18](https://github.com/expo/expo)
+# [expo-dev-client@4.0.20](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -16264,7 +16423,7 @@ If you encounter any issues using this package in your project, please [report y
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-dev-launcher@4.0.20](https://github.com/expo/expo)
+# [expo-dev-launcher@4.0.22](https://github.com/expo/expo)
 
 ~~~
 # expo-dev-launcher
@@ -16365,7 +16524,7 @@ npm install expo-dev-menu-interface
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-dev-menu@5.0.15](https://github.com/expo/expo)
+# [expo-dev-menu@5.0.16](https://github.com/expo/expo)
 
 ~~~
 # 📦 expo-dev-menu
@@ -16592,7 +16751,7 @@ This module requires permissions to interact with the filesystem and create resu
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-font@12.0.7](https://github.com/expo/expo)
+# [expo-font@12.0.9](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -16638,7 +16797,7 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-image@1.12.12](https://github.com/expo/expo)
+# [expo-image@1.12.13](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -16946,7 +17105,7 @@ npm install expo-modules-autolinking
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-modules-core@1.12.15](https://github.com/expo/expo)
+# [expo-modules-core@1.12.19](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -17049,7 +17208,7 @@ You can read more about the scripts and libraries used in the examples above in 
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-notifications@0.28.9](https://github.com/expo/expo)
+# [expo-notifications@0.28.10](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -19103,7 +19262,7 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-sqlite@14.0.3](https://github.com/expo/expo)
+# [expo-sqlite@14.0.4](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -19196,7 +19355,7 @@ No additional setup necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-system-ui@3.0.6](https://github.com/expo/expo)
+# [expo-system-ui@3.0.7](https://github.com/expo/expo)
 
 ~~~
 # expo-system-ui
@@ -19333,7 +19492,7 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo@51.0.14](https://github.com/expo/expo)
+# [expo@51.0.21](https://github.com/expo/expo)
 
 ~~~
 # expo
@@ -36501,6 +36660,32 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ~~~
 
+# [pretty-format@24.9.0](https://github.com/facebook/jest)
+
+~~~
+MIT License
+
+Copyright (c) Facebook, Inc. and its affiliates.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+~~~
+
 # [pretty-format@26.6.2](https://github.com/facebook/jest)
 
 ~~~
@@ -37760,7 +37945,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [react-native-safe-area-context@4.10.1](https://github.com/th3rdwave/react-native-safe-area-context)
+# [react-native-safe-area-context@4.10.5](https://github.com/th3rdwave/react-native-safe-area-context)
 
 ~~~
 MIT License
@@ -37999,7 +38184,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [react-native@0.74.2](https://github.com/facebook/react-native)
+# [react-native@0.74.3](https://github.com/facebook/react-native)
 
 ~~~
 MIT License
@@ -42705,6 +42890,32 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
+# [trim-right@1.0.1](https://github.com/sindresorhus/trim-right)
+
+~~~
+The MIT License (MIT)
+
+Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (sindresorhus.com)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+~~~
+
 # [ts-api-utils@1.3.0](https://github.com/JoshuaKGoldberg/ts-api-utils)
 
 ~~~
@@ -45267,5 +45478,45 @@ Permission is hereby granted, free of charge, to any person obtaining a copy of 
 The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+~~~
+
+# [zod-validation-error@2.1.0](https://github.com/causaly/zod-validation-error)
+
+~~~
+(The MIT License)
+
+Copyright 2022 Causaly, Inc <front-end@causaly.com>
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+~~~
+
+# [zod@3.23.8](https://github.com/colinhacks/zod)
+
+~~~
+MIT License
+
+Copyright (c) 2020 Colin McDonnell
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 ~~~
 
