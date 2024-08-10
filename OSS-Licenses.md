@@ -3869,6 +3869,32 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
+# [@eslint-community/regexpp@4.11.0](https://github.com/eslint-community/regexpp)
+
+~~~
+MIT License
+
+Copyright (c) 2018 Toru Nagashima
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+~~~
+
 # [@eslint/eslintrc@2.1.4](https://github.com/eslint/eslintrc)
 
 ~~~
@@ -4133,7 +4159,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ~~~
 
-# [@expo/cli@0.18.25](https://github.com/expo/expo)
+# [@expo/cli@0.18.28](https://github.com/expo/expo)
 
 ~~~
 <!-- Title -->
@@ -4770,33 +4796,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@expo/metro-config@0.18.7](https://github.com/expo/expo)
-
-~~~
-The MIT License (MIT)
-
-Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-~~~
-
-# [@expo/metro-config@0.18.8](https://github.com/expo/expo)
+# [@expo/metro-config@0.18.11](https://github.com/expo/expo)
 
 ~~~
 The MIT License (MIT)
@@ -5230,7 +5230,7 @@ for (const line of lines) {
 ```
 ~~~
 
-# [@gorhom/bottom-sheet@4.6.3](https://github.com/gorhom/react-native-bottom-sheet)
+# [@gorhom/bottom-sheet@4.6.4](https://github.com/gorhom/react-native-bottom-sheet)
 
 ~~~
 MIT License
@@ -6915,7 +6915,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native/assets-registry@0.74.85](https://github.com/facebook/react-native)
+# [@react-native/assets-registry@0.74.87](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/assets-registry
@@ -6941,7 +6941,7 @@ To run the tests in this package, run the following commands from the React Nati
 2. `yarn jest packages/assets`.
 ~~~
 
-# [@react-native/babel-plugin-codegen@0.74.85](https://github.com/facebook/react-native)
+# [@react-native/babel-plugin-codegen@0.74.87](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/babel-plugin-codegen
@@ -6967,7 +6967,7 @@ To run the tests in this package, run the following commands from the React Nati
 2. `yarn jest packages/babel-plugin-codegen`.
 ~~~
 
-# [@react-native/babel-preset@0.74.85](https://github.com/facebook/react-native)
+# [@react-native/babel-preset@0.74.87](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/babel-preset
@@ -7013,7 +7013,7 @@ You can further customize your Babel configuration by specifying plugins and oth
 If you get stuck configuring Babel, please ask a question on Stack Overflow or find a consultant for help. If you discover a bug, please open up an issue.
 ~~~
 
-# [@react-native/codegen@0.74.85](https://github.com/facebook/react-native)
+# [@react-native/codegen@0.74.87](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/codegen
@@ -7039,7 +7039,7 @@ To run the tests in this package, run the following commands from the React Nati
 2. `yarn jest packages/react-native-codegen`.
 ~~~
 
-# [@react-native/community-cli-plugin@0.74.85](https://github.com/facebook/react-native)
+# [@react-native/community-cli-plugin@0.74.87](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/community-cli-plugin
@@ -7178,6 +7178,48 @@ node scripts/debugger-frontend/sync-and-build --branch 0.73-stable
 By default, this will clone and build from [facebookexperimental/rn-chrome-devtools-frontend](https://github.com/facebookexperimental/rn-chrome-devtools-frontend).
 ~~~
 
+# [@react-native/debugger-frontend@0.74.87](https://github.com/facebook/react-native)
+
+~~~
+# @react-native/debugger-frontend
+
+![npm package](https://img.shields.io/npm/v/@react-native/debugger-frontend?color=brightgreen&label=npm%20package)
+
+Debugger frontend for React Native based on Chrome DevTools.
+
+This package is internal to React Native and is intended to be used via [`@react-native/dev-middleware`](https://www.npmjs.com/package/@react-native/dev-middleware).
+
+## Usage
+
+The package exports the absolute path to the directory containing the frontend assets.
+
+```js
+const frontendPath = require('@react-native/debugger-frontend');
+
+// Pass frontendPath to a static server, etc
+```
+
+## Contributing
+
+### Source repo
+
+Source code for this package lives in the [facebookexperimental/rn-chrome-devtools-frontend](https://github.com/facebookexperimental/rn-chrome-devtools-frontend) repo. See below for how we build and check in changes.
+
+### Updating the frontend assets
+
+The compiled assets for the debugger frontend are periodically checked into this package under the `dist/` folder. To update these, run `node scripts/debugger-frontend/sync-and-build` from the root of your `react-native` checkout.
+
+```sh
+# For main
+node scripts/debugger-frontend/sync-and-build --branch main
+
+# For stable branches (e.g. '0.73-stable')
+node scripts/debugger-frontend/sync-and-build --branch 0.73-stable
+```
+
+By default, this will clone and build from [facebookexperimental/rn-chrome-devtools-frontend](https://github.com/facebookexperimental/rn-chrome-devtools-frontend).
+~~~
+
 # [@react-native/dev-middleware@0.74.85](https://github.com/facebook/react-native)
 
 ~~~
@@ -7272,7 +7314,101 @@ WebSocket handler that proxies CDP messages to/from the corresponding device.
 Changes to this package can be made locally and tested against the `rn-tester` app, per the [Contributing guide](https://reactnative.dev/contributing/overview#contributing-code). During development, this package is automatically run from source with no build step.
 ~~~
 
-# [@react-native/gradle-plugin@0.74.85](https://github.com/facebook/react-native)
+# [@react-native/dev-middleware@0.74.87](https://github.com/facebook/react-native)
+
+~~~
+# @react-native/dev-middleware
+
+![npm package](https://img.shields.io/npm/v/@react-native/dev-middleware?color=brightgreen&label=npm%20package)
+
+Dev server middleware supporting core React Native development features. This package is preconfigured in all React Native projects.
+
+## Usage
+
+Middleware can be attached to a dev server (e.g. [Metro](https://facebook.github.io/metro/docs/getting-started)) using the `createDevMiddleware` API.
+
+```js
+import { createDevMiddleware } from '@react-native/dev-middleware';
+
+function myDevServerImpl(args) {
+  ...
+
+  const {middleware, websocketEndpoints} = createDevMiddleware({
+    projectRoot: metroConfig.projectRoot,
+    serverBaseUrl: `http://${args.host}:${args.port}`,
+    logger,
+  });
+
+  await Metro.runServer(metroConfig, {
+    host: args.host,
+    ...,
+    unstable_extraMiddleware: [
+      middleware,
+      // Optionally extend with additional HTTP middleware
+    ],
+    websocketEndpoints: {
+      ...websocketEndpoints,
+      // Optionally extend with additional WebSocket endpoints
+    },
+  });
+}
+```
+
+## Included middleware
+
+`@react-native/dev-middleware` is designed for integrators such as [`@expo/dev-server`](https://www.npmjs.com/package/@expo/dev-server) and [`@react-native/community-cli-plugin`](https://github.com/facebook/react-native/tree/main/packages/community-cli-plugin). It provides a common default implementation for core React Native dev server responsibilities.
+
+We intend to keep this to a narrow set of functionality, based around:
+
+- **Debugging** — The [Chrome DevTools protocol (CDP)](https://chromedevtools.github.io/devtools-protocol/) endpoints supported by React Native, including the Inspector Proxy, which facilitates connections with multiple devices.
+- **Dev actions** — Endpoints implementing core [Dev Menu](https://reactnative.dev/docs/debugging#accessing-the-dev-menu) actions, e.g. reloading the app, opening the debugger frontend.
+
+### HTTP endpoints
+
+<small>`DevMiddlewareAPI.middleware`</small>
+
+These are exposed as a [`connect`](https://www.npmjs.com/package/connect) middleware handler, assignable to `Metro.runServer` or other compatible HTTP servers.
+
+#### GET `/json/list`, `/json` ([CDP](https://chromedevtools.github.io/devtools-protocol/#endpoints))
+
+Returns the list of available WebSocket targets for all connected React Native app sessions.
+
+#### GET `/json/version` ([CDP](https://chromedevtools.github.io/devtools-protocol/#endpoints))
+
+Returns version metadata used by Chrome DevTools.
+
+#### GET `/debugger-frontend`
+
+Subpaths of this endpoint are reserved to serve the JavaScript debugger frontend.
+
+#### POST `/open-debugger`
+
+Open the JavaScript debugger for a given CDP target (direct Hermes debugging).
+
+<details>
+<summary>Example</summary>
+
+    curl -X POST 'http://localhost:8081/open-debugger?appId=com.meta.RNTester'
+</details>
+
+### WebSocket endpoints
+
+<small>`DevMiddlewareAPI.websocketEndpoints`</small>
+
+#### `/inspector/device`
+
+WebSocket handler for registering device connections.
+
+#### `/inspector/debug`
+
+WebSocket handler that proxies CDP messages to/from the corresponding device.
+
+## Contributing
+
+Changes to this package can be made locally and tested against the `rn-tester` app, per the [Contributing guide](https://reactnative.dev/contributing/overview#contributing-code). During development, this package is automatically run from source with no build step.
+~~~
+
+# [@react-native/gradle-plugin@0.74.87](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/gradle-plugin
@@ -7300,7 +7436,7 @@ To run the tests in this package, run the following commands from the React Nati
 2. `yarn jest packages/react-native-gradle-plugin`.
 ~~~
 
-# [@react-native/js-polyfills@0.74.85](https://github.com/facebook/react-native)
+# [@react-native/js-polyfills@0.74.87](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/js-polyfills
@@ -7326,7 +7462,7 @@ To run the tests in this package, run the following commands from the React Nati
 2. `yarn jest packages/polyfills`.
 ~~~
 
-# [@react-native/metro-babel-transformer@0.74.85](https://github.com/facebook/react-native)
+# [@react-native/metro-babel-transformer@0.74.87](https://github.com/facebook/react-native)
 
 ~~~
 
@@ -7358,7 +7494,33 @@ To run the tests in this package, run the following commands from the React Nati
 2. `yarn jest packages/normalize-color`.
 ~~~
 
-# [@react-native/virtualized-lists@0.74.85](https://github.com/facebook/react-native)
+# [@react-native/normalize-colors@0.74.87](https://github.com/facebook/react-native)
+
+~~~
+# @react-native/normalize-colors
+
+[![Version][version-badge]][package]
+
+## Installation
+
+```
+yarn add --dev @react-native/normalize-colors
+```
+
+*Note: We're using `yarn` to install deps. Feel free to change commands to use `npm` 3+ and `npx` if you like*
+
+[version-badge]: https://img.shields.io/npm/v/@react-native/normalize-colors?style=flat-square
+[package]: https://www.npmjs.com/package/@react-native/normalize-colors
+
+## Testing
+
+To run the tests in this package, run the following commands from the React Native root folder:
+
+1. `yarn` to install the dependencies. You just need to run this once
+2. `yarn jest packages/normalize-color`.
+~~~
+
+# [@react-native/virtualized-lists@0.74.87](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/virtualized-lists
@@ -9047,6 +9209,32 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ~~~
 
+# [acorn@8.12.1](https://github.com/acornjs/acorn)
+
+~~~
+MIT License
+
+Copyright (C) 2012-2022 by various contributors (see AUTHORS)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+~~~
+
 # [agent-base@6.0.2](https://github.com/TooTallNate/node-agent-base)
 
 ~~~
@@ -10337,7 +10525,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [axios@1.7.2](https://github.com/axios/axios)
+# [axios@1.7.3](https://github.com/axios/axios)
 
 ~~~
 # Copyright (c) 2014-present Matt Zabriskie & Collaborators
@@ -10547,7 +10735,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [babel-preset-expo@11.0.12](https://github.com/expo/expo)
+# [babel-preset-expo@11.0.13](https://github.com/expo/expo)
 
 ~~~
 # babel-preset-expo
@@ -13782,6 +13970,32 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
+# [dayjs@1.11.12](https://github.com/iamkun/dayjs)
+
+~~~
+MIT License
+
+Copyright (c) 2018-present, iamkun
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+~~~
+
 # [debug@2.6.9](https://github.com/visionmedia/debug)
 
 ~~~
@@ -15755,7 +15969,7 @@ ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ~~~
 
-# [esquery@1.5.0](https://github.com/estools/esquery)
+# [esquery@1.6.0](https://github.com/estools/esquery)
 
 ~~~
 Copyright (c) 2013, Joel Feenstra
@@ -16390,7 +16604,7 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-dev-client@4.0.20](https://github.com/expo/expo)
+# [expo-dev-client@4.0.22](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -16423,7 +16637,7 @@ If you encounter any issues using this package in your project, please [report y
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-dev-launcher@4.0.22](https://github.com/expo/expo)
+# [expo-dev-launcher@4.0.24](https://github.com/expo/expo)
 
 ~~~
 # expo-dev-launcher
@@ -16524,7 +16738,7 @@ npm install expo-dev-menu-interface
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-dev-menu@5.0.16](https://github.com/expo/expo)
+# [expo-dev-menu@5.0.18](https://github.com/expo/expo)
 
 ~~~
 # 📦 expo-dev-menu
@@ -16614,7 +16828,7 @@ npx expo install expo-device
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-doctor@1.6.1](https://github.com/expo/expo)
+# [expo-doctor@1.9.0](https://github.com/expo/expo)
 
 ~~~
 The MIT License (MIT)
@@ -17105,7 +17319,7 @@ npm install expo-modules-autolinking
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-modules-core@1.12.19](https://github.com/expo/expo)
+# [expo-modules-core@1.12.20](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -17208,7 +17422,7 @@ You can read more about the scripts and libraries used in the examples above in 
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-notifications@0.28.10](https://github.com/expo/expo)
+# [expo-notifications@0.28.15](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -19262,7 +19476,7 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-sqlite@14.0.4](https://github.com/expo/expo)
+# [expo-sqlite@14.0.6](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -19492,7 +19706,7 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo@51.0.21](https://github.com/expo/expo)
+# [expo@51.0.26](https://github.com/expo/expo)
 
 ~~~
 # expo
@@ -22613,32 +22827,6 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [is-ci@2.0.0](https://github.com/watson/is-ci)
-
-~~~
-The MIT License (MIT)
-
-Copyright (c) 2016-2018 Thomas Watson Steen
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-~~~
-
 # [is-core-module@2.13.1](https://github.com/inspect-js/is-core-module)
 
 ~~~
@@ -24349,6 +24537,32 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ~~~
 
+# [json-stable-stringify@1.1.1](https://github.com/ljharb/json-stable-stringify)
+
+~~~
+MIT License
+
+Copyright (c) 2013 contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+~~~
+
 # [json5@2.2.3](https://github.com/json5/json5)
 
 ~~~
@@ -24415,6 +24629,77 @@ THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS
 OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
  ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+~~~
+
+# [jsonify@0.0.1](https://github.com/ljharb/jsonify)
+
+~~~
+# jsonify <sup>[![Version Badge][npm-version-svg]][package-url]</sup>
+
+[![github actions][actions-image]][actions-url]
+[![coverage][codecov-image]][codecov-url]
+[![License][license-image]][license-url]
+[![Downloads][downloads-image]][downloads-url]
+
+[![npm badge][npm-badge-png]][package-url]
+
+This module provides Douglas Crockford's JSON implementation without modifying any globals.
+
+`stringify` and `parse` are merely exported without respect to whether or not a global `JSON` object exists.
+
+[![build status](https://secure.travis-ci.org/ljharb/jsonify.png)](https://travis-ci.org/ljharb/jsonify)
+
+# methods
+
+``` js
+var json = require('jsonify');
+```
+
+## json.parse(source, reviver)
+
+Return a new javascript object from a parse of the `source` string.
+
+If a `reviver` function is specified, walk the structure passing each name/value pair to `reviver.call(parent, key, value)` to transform the `value` before parsing it.
+
+## json.stringify(value, replacer, space)
+
+Return a string representation for `value`.
+
+If `replacer` is specified, walk the structure passing each name/value pair to `replacer.call(parent, key, value)` to transform the `value` before stringifying it.
+
+If `space` is a number, indent the result by that many spaces.
+If `space` is a string, use `space` as the indentation.
+
+# install
+
+With [npm](https://npmjs.org) do:
+
+```
+npm install jsonify
+```
+
+To use this module in the browser, check out
+[browserify](https://github.com/browserify/browserify).
+
+# license
+
+public domain
+
+[package-url]: https://npmjs.org/package/jsonify
+[npm-version-svg]: https://versionbadg.es/ljharb/jsonify.svg
+[deps-svg]: https://david-dm.org/ljharb/jsonify.svg
+[deps-url]: https://david-dm.org/ljharb/jsonify
+[dev-deps-svg]: https://david-dm.org/ljharb/jsonify/dev-status.svg
+[dev-deps-url]: https://david-dm.org/ljharb/jsonify#info=devDependencies
+[npm-badge-png]: https://nodei.co/npm/jsonify.png?downloads=true&stars=true
+[license-image]: https://img.shields.io/npm/l/jsonify.svg
+[license-url]: LICENSE
+[downloads-image]: https://img.shields.io/npm/dm/jsonify.svg
+[downloads-url]: https://npm-stat.com/charts.html?package=jsonify
+[codecov-image]: https://codecov.io/gh/ljharb/jsonify/branch/main/graphs/badge.svg
+[codecov-url]: https://app.codecov.io/gh/ljharb/jsonify/
+[actions-image]: https://img.shields.io/endpoint?url=https://github-actions-badge-u3jn4tfpocch.runkit.sh/ljharb/jsonify
+[actions-url]: https://github.com/ljharb/jsonify/actions
 ~~~
 
 # [keyv@4.5.4](https://github.com/jaredwray/keyv)
@@ -26973,6 +27258,26 @@ ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR
 IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ~~~
 
+# [lru-cache@10.4.3](https://github.com/isaacs/node-lru-cache)
+
+~~~
+The ISC License
+
+Copyright (c) 2010-2023 Isaac Z. Schlueter and Contributors
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR
+IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+~~~
+
 # [lru-cache@5.1.1](https://github.com/isaacs/node-lru-cache)
 
 ~~~
@@ -27013,7 +27318,7 @@ ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR
 IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ~~~
 
-# [lucide-static@0.378.0](https://github.com/lucide-icons/lucide)
+# [lucide-static@0.427.0](https://github.com/lucide-icons/lucide)
 
 ~~~
 ISC License
@@ -30056,7 +30361,7 @@ Supported Environments:
 {{/module}}
 ~~~
 
-# [patch-package@6.5.1](https://github.com/ds300/patch-package)
+# [patch-package@8.0.0](https://github.com/ds300/patch-package)
 
 ~~~
 Copyright (c) 2017-Present David Sheldrick
@@ -38158,7 +38463,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [react-native-zip-archive@6.1.2](https://github.com/mockingbot/react-native-zip-archive)
+# [react-native-zip-archive@6.1.0](https://github.com/mockingbot/react-native-zip-archive)
 
 ~~~
 The MIT License (MIT)
@@ -38184,7 +38489,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [react-native@0.74.3](https://github.com/facebook/react-native)
+# [react-native@0.74.5](https://github.com/facebook/react-native)
 
 ~~~
 MIT License
@@ -39780,6 +40085,26 @@ IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ~~~
 
 # [semver@7.6.2](https://github.com/npm/node-semver)
+
+~~~
+The ISC License
+
+Copyright (c) Isaac Z. Schlueter and Contributors
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR
+IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+~~~
+
+# [semver@7.6.3](https://github.com/npm/node-semver)
 
 ~~~
 The ISC License
@@ -45340,10 +45665,10 @@ ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR
 IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ~~~
 
-# [yaml@1.10.2](https://github.com/eemeli/yaml)
+# [yaml@2.4.3](https://github.com/eemeli/yaml)
 
 ~~~
-Copyright 2018 Eemeli Aro <eemeli@gmail.com>
+Copyright Eemeli Aro <eemeli@gmail.com>
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
 with or without fee is hereby granted, provided that the above copyright notice
@@ -45358,7 +45683,7 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 ~~~
 
-# [yaml@2.4.3](https://github.com/eemeli/yaml)
+# [yaml@2.5.0](https://github.com/eemeli/yaml)
 
 ~~~
 Copyright Eemeli Aro <eemeli@gmail.com>
