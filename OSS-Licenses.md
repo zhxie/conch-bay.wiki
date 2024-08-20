@@ -4159,7 +4159,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ~~~
 
-# [@expo/cli@0.18.28](https://github.com/expo/expo)
+# [@expo/cli@0.18.29](https://github.com/expo/expo)
 
 ~~~
 <!-- Title -->
@@ -10735,7 +10735,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [babel-preset-expo@11.0.13](https://github.com/expo/expo)
+# [babel-preset-expo@11.0.14](https://github.com/expo/expo)
 
 ~~~
 # babel-preset-expo
@@ -16604,7 +16604,7 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-dev-client@4.0.22](https://github.com/expo/expo)
+# [expo-dev-client@4.0.23](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -16637,7 +16637,7 @@ If you encounter any issues using this package in your project, please [report y
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-dev-launcher@4.0.24](https://github.com/expo/expo)
+# [expo-dev-launcher@4.0.25](https://github.com/expo/expo)
 
 ~~~
 # expo-dev-launcher
@@ -16738,7 +16738,7 @@ npm install expo-dev-menu-interface
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-dev-menu@5.0.18](https://github.com/expo/expo)
+# [expo-dev-menu@5.0.19](https://github.com/expo/expo)
 
 ~~~
 # 📦 expo-dev-menu
@@ -17011,7 +17011,7 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-image@1.12.13](https://github.com/expo/expo)
+# [expo-image@1.12.14](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -17281,7 +17281,7 @@ Code to parse and use Expo and Expo Updates manifests.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-modules-autolinking@1.11.1](https://github.com/expo/expo)
+# [expo-modules-autolinking@1.11.2](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -17319,7 +17319,7 @@ npm install expo-modules-autolinking
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-modules-core@1.12.20](https://github.com/expo/expo)
+# [expo-modules-core@1.12.21](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -19706,7 +19706,7 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo@51.0.26](https://github.com/expo/expo)
+# [expo@51.0.28](https://github.com/expo/expo)
 
 ~~~
 # expo
