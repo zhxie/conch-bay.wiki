@@ -16604,7 +16604,7 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-dev-client@4.0.23](https://github.com/expo/expo)
+# [expo-dev-client@4.0.25](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -16637,7 +16637,7 @@ If you encounter any issues using this package in your project, please [report y
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-dev-launcher@4.0.25](https://github.com/expo/expo)
+# [expo-dev-launcher@4.0.27](https://github.com/expo/expo)
 
 ~~~
 # expo-dev-launcher
@@ -16738,7 +16738,7 @@ npm install expo-dev-menu-interface
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-dev-menu@5.0.19](https://github.com/expo/expo)
+# [expo-dev-menu@5.0.21](https://github.com/expo/expo)
 
 ~~~
 # 📦 expo-dev-menu
@@ -17011,7 +17011,7 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-image@1.12.14](https://github.com/expo/expo)
+# [expo-image@1.12.15](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -17319,7 +17319,7 @@ npm install expo-modules-autolinking
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-modules-core@1.12.21](https://github.com/expo/expo)
+# [expo-modules-core@1.12.23](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -17422,7 +17422,7 @@ You can read more about the scripts and libraries used in the examples above in 
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-notifications@0.28.15](https://github.com/expo/expo)
+# [expo-notifications@0.28.16](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -19706,7 +19706,7 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo@51.0.28](https://github.com/expo/expo)
+# [expo@51.0.31](https://github.com/expo/expo)
 
 ~~~
 # expo
