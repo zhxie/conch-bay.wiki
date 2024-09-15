@@ -16604,7 +16604,7 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-dev-client@4.0.25](https://github.com/expo/expo)
+# [expo-dev-client@4.0.26](https://github.com/expo/expo)
 
 ~~~
 <p>
