@@ -24468,7 +24468,7 @@ ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR
 IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ~~~
 
-# [lucide-static@0.427.0](https://github.com/lucide-icons/lucide)
+# [lucide-static@0.460.0](https://github.com/lucide-icons/lucide)
 
 ~~~
 ISC License
