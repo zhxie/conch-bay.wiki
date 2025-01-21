@@ -3407,7 +3407,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ~~~
 
-# [@expo/cli@0.21.8](https://github.com/expo/expo)
+# [@expo/cli@0.22.9](https://github.com/expo/expo)
 
 ~~~
 <!-- Title -->
@@ -3634,12 +3634,12 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@expo/config@10.0.4](https://github.com/expo/expo)
+# [@expo/config-types@52.0.3](https://github.com/expo/expo)
 
 ~~~
 The MIT License (MIT)
 
-Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)
+Copyright (c) 2020-present 650 Industries, Inc. (aka Expo)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -3660,7 +3660,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@expo/config@10.0.5](https://github.com/expo/expo)
+# [@expo/config@10.0.8](https://github.com/expo/expo)
 
 ~~~
 The MIT License (MIT)
@@ -3966,7 +3966,7 @@ pristine state for another round of testing.
 MIT © [Dave Wasmer](http://davewasmer.com)
 ~~~
 
-# [@expo/env@0.4.0](https://github.com/expo/expo)
+# [@expo/env@0.4.1](https://github.com/expo/expo)
 
 ~~~
 The MIT License (MIT)
@@ -3992,7 +3992,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@expo/fingerprint@0.11.2](https://github.com/expo/expo)
+# [@expo/fingerprint@0.11.7](https://github.com/expo/expo)
 
 ~~~
 The MIT License (MIT)
@@ -4018,7 +4018,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@expo/image-utils@0.6.3](https://github.com/expo/expo)
+# [@expo/image-utils@0.6.4](https://github.com/expo/expo)
 
 ~~~
 The MIT License (MIT)
@@ -4070,7 +4070,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@expo/metro-config@0.19.4](https://github.com/expo/expo)
+# [@expo/json-file@9.0.1](https://github.com/expo/expo)
 
 ~~~
 The MIT License (MIT)
@@ -4096,7 +4096,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@expo/osascript@2.1.4](https://github.com/expo/expo)
+# [@expo/metro-config@0.19.9](https://github.com/expo/expo)
 
 ~~~
 The MIT License (MIT)
@@ -4122,7 +4122,33 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@expo/package-manager@1.6.1](https://github.com/expo/expo)
+# [@expo/osascript@2.1.5](https://github.com/expo/expo)
+
+~~~
+The MIT License (MIT)
+
+Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+~~~
+
+# [@expo/package-manager@1.7.1](https://github.com/expo/expo)
 
 ~~~
 The MIT License (MIT)
@@ -4161,7 +4187,20 @@ SOFTWARE.
 Forked from this [repo](https://github.com/TooTallNate/plist.js).
 ~~~
 
-# [@expo/prebuild-config@8.0.20](https://github.com/expo/expo)
+# [@expo/plist@0.2.1](https://github.com/expo/expo)
+
+~~~
+<!-- Title -->
+<h1 align="center">
+👋 Welcome to <br><code>@expo/plist</code>
+</h1>
+
+<p align="center">A macOS Plist parser/builder for Node.js and browsers.</p>
+
+Forked from this [repo](https://github.com/TooTallNate/plist.js).
+~~~
+
+# [@expo/prebuild-config@8.0.25](https://github.com/expo/expo)
 
 ~~~
 The MIT License (MIT)
@@ -5646,7 +5685,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@react-native/assets-registry@0.76.3](https://github.com/facebook/react-native)
+# [@react-native/assets-registry@0.76.6](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/assets-registry
@@ -5672,7 +5711,7 @@ To run the tests in this package, run the following commands from the React Nati
 2. `yarn jest packages/assets`.
 ~~~
 
-# [@react-native/babel-plugin-codegen@0.76.3](https://github.com/facebook/react-native)
+# [@react-native/babel-plugin-codegen@0.76.6](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/babel-plugin-codegen
@@ -5698,7 +5737,7 @@ To run the tests in this package, run the following commands from the React Nati
 2. `yarn jest packages/babel-plugin-codegen`.
 ~~~
 
-# [@react-native/babel-preset@0.76.3](https://github.com/facebook/react-native)
+# [@react-native/babel-preset@0.76.6](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/babel-preset
@@ -5744,7 +5783,7 @@ You can further customize your Babel configuration by specifying plugins and oth
 If you get stuck configuring Babel, please ask a question on Stack Overflow or find a consultant for help. If you discover a bug, please open up an issue.
 ~~~
 
-# [@react-native/codegen@0.76.3](https://github.com/facebook/react-native)
+# [@react-native/codegen@0.76.6](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/codegen
@@ -5770,7 +5809,7 @@ To run the tests in this package, run the following commands from the React Nati
 2. `yarn jest packages/react-native-codegen`.
 ~~~
 
-# [@react-native/community-cli-plugin@0.76.3](https://github.com/facebook/react-native)
+# [@react-native/community-cli-plugin@0.76.6](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/community-cli-plugin
@@ -5849,7 +5888,7 @@ npx react-native bundle --entry-file <path> [options]
 Changes to this package can be made locally and tested against the `rn-tester` app, per the [Contributing guide](https://reactnative.dev/contributing/overview#contributing-code). During development, this package is automatically run from source with no build step.
 ~~~
 
-# [@react-native/debugger-frontend@0.76.3](https://github.com/facebook/react-native)
+# [@react-native/debugger-frontend@0.76.6](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/debugger-frontend
@@ -5891,7 +5930,7 @@ node scripts/debugger-frontend/sync-and-build --branch 0.73-stable
 By default, this will clone and build from [facebookexperimental/rn-chrome-devtools-frontend](https://github.com/facebookexperimental/rn-chrome-devtools-frontend).
 ~~~
 
-# [@react-native/dev-middleware@0.76.3](https://github.com/facebook/react-native)
+# [@react-native/dev-middleware@0.76.6](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/dev-middleware
@@ -5985,7 +6024,7 @@ WebSocket handler that proxies CDP messages to/from the corresponding device.
 Changes to this package can be made locally and tested against the `rn-tester` app, per the [Contributing guide](https://reactnative.dev/contributing/overview#contributing-code). During development, this package is automatically run from source with no build step.
 ~~~
 
-# [@react-native/gradle-plugin@0.76.3](https://github.com/facebook/react-native)
+# [@react-native/gradle-plugin@0.76.6](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/gradle-plugin
@@ -6013,7 +6052,7 @@ To run the tests in this package, run the following commands from the React Nati
 2. `./gradlew -p packages/gradle-plugin test`.
 ~~~
 
-# [@react-native/js-polyfills@0.76.3](https://github.com/facebook/react-native)
+# [@react-native/js-polyfills@0.76.6](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/js-polyfills
@@ -6039,13 +6078,13 @@ To run the tests in this package, run the following commands from the React Nati
 2. `yarn jest packages/polyfills`.
 ~~~
 
-# [@react-native/metro-babel-transformer@0.76.3](https://github.com/facebook/react-native)
+# [@react-native/metro-babel-transformer@0.76.6](https://github.com/facebook/react-native)
 
 ~~~
 
 ~~~
 
-# [@react-native/normalize-colors@0.76.3](https://github.com/facebook/react-native)
+# [@react-native/normalize-colors@0.76.6](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/normalize-colors
@@ -6071,7 +6110,7 @@ To run the tests in this package, run the following commands from the React Nati
 2. `yarn jest packages/normalize-color`.
 ~~~
 
-# [@react-native/virtualized-lists@0.76.3](https://github.com/facebook/react-native)
+# [@react-native/virtualized-lists@0.76.6](https://github.com/facebook/react-native)
 
 ~~~
 # @react-native/virtualized-lists
@@ -8674,7 +8713,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ~~~
 
-# [babel-preset-expo@12.0.2](https://github.com/expo/expo)
+# [babel-preset-expo@12.0.6](https://github.com/expo/expo)
 
 ~~~
 # babel-preset-expo
@@ -14078,7 +14117,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ~~~
 
-# [expo-application@6.0.1](https://github.com/expo/expo)
+# [expo-application@6.0.2](https://github.com/expo/expo)
 
 ~~~
 # expo-application
@@ -14109,7 +14148,7 @@ npx expo install expo-application
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-asset@11.0.1](https://github.com/expo/expo)
+# [expo-asset@11.0.2](https://github.com/expo/expo)
 
 ~~~
 # expo-asset
@@ -14140,7 +14179,7 @@ npx expo install expo-asset
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-background-fetch@13.0.3](https://github.com/expo/expo)
+# [expo-background-fetch@13.0.4](https://github.com/expo/expo)
 
 ~~~
 # expo-background-fetch
@@ -14189,7 +14228,7 @@ In order to use `BackgroundFetch` API in standalone, detached and bare apps on i
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-blur@14.0.1](https://github.com/expo/expo)
+# [expo-blur@14.0.2](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -14236,7 +14275,7 @@ Run `npx pod-install` after installing the npm package.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-build-properties@0.13.1](https://github.com/expo/expo)
+# [expo-build-properties@0.13.2](https://github.com/expo/expo)
 
 ~~~
 # expo-build-properties
@@ -14283,7 +14322,7 @@ Add plugin to `app.json`. For example:
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide][https://github.com/expo/expo#contributing].
 ~~~
 
-# [expo-clipboard@7.0.0](https://github.com/expo/expo)
+# [expo-clipboard@7.0.1](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -14325,7 +14364,7 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-constants@17.0.3](https://github.com/expo/expo)
+# [expo-constants@17.0.4](https://github.com/expo/expo)
 
 ~~~
 # expo-constants
@@ -14356,7 +14395,7 @@ npx expo install expo-constants
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-crypto@14.0.1](https://github.com/expo/expo)
+# [expo-crypto@14.0.2](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -14402,7 +14441,7 @@ Run `npx pod-install` after installing the npm package.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-dev-client@5.0.4](https://github.com/expo/expo)
+# [expo-dev-client@5.0.9](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -14435,7 +14474,7 @@ If you encounter any issues using this package in your project, please [report y
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-dev-launcher@5.0.16](https://github.com/expo/expo)
+# [expo-dev-launcher@5.0.23](https://github.com/expo/expo)
 
 ~~~
 # expo-dev-launcher
@@ -14536,7 +14575,7 @@ npm install expo-dev-menu-interface
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-dev-menu@6.0.11](https://github.com/expo/expo)
+# [expo-dev-menu@6.0.16](https://github.com/expo/expo)
 
 ~~~
 # 📦 expo-dev-menu
@@ -14588,7 +14627,7 @@ To update the JavaScript code inside the `app` folder, you need to run the `dev-
 5. Once you've made all the necessary changes run `yarn bundle:prod:ios && yarn bundle:prod:android` to update the embedded bundle
 ~~~
 
-# [expo-device@7.0.1](https://github.com/expo/expo)
+# [expo-device@7.0.2](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -14652,7 +14691,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [expo-document-picker@13.0.1](https://github.com/expo/expo)
+# [expo-document-picker@13.0.2](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -14716,7 +14755,7 @@ You can change the `com.apple.developer.icloud-container-environment` entitlemen
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-file-system@18.0.4](https://github.com/expo/expo)
+# [expo-file-system@18.0.7](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -14763,7 +14802,7 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-font@13.0.1](https://github.com/expo/expo)
+# [expo-font@13.0.3](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -14809,7 +14848,7 @@ Run `npx pod-install` after installing the npm package.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-image@2.0.2](https://github.com/expo/expo)
+# [expo-image@2.0.4](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -14878,7 +14917,7 @@ No additional setup necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-intent-launcher@12.0.1](https://github.com/expo/expo)
+# [expo-intent-launcher@12.0.2](https://github.com/expo/expo)
 
 ~~~
 # expo-intent-launcher
@@ -14929,7 +14968,7 @@ Utilities for reading JSONObjects (Android) and NSDictionaries (iOS) for React N
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-keep-awake@14.0.1](https://github.com/expo/expo)
+# [expo-keep-awake@14.0.2](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -14975,7 +15014,38 @@ Run `npx pod-install` after installing the npm package.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-localization@16.0.0](https://github.com/expo/expo)
+# [expo-linking@7.0.4](https://github.com/expo/expo)
+
+~~~
+# expo-linking
+
+Create and open deep links universally.
+
+# API documentation
+
+- [Documentation for the latest stable release](https://docs.expo.dev/versions/latest/sdk/linking/)
+- [Documentation for the main branch](https://docs.expo.dev/versions/unversioned/sdk/linking/)
+
+# Installation in managed Expo projects
+
+For [managed](https://docs.expo.dev/archive/managed-vs-bare/) Expo projects, please follow the installation instructions in the [API documentation for the latest stable release](https://docs.expo.dev/versions/latest/sdk/linking/). If you follow the link and there is no documentation available then this library is not yet usable within managed projects &mdash; it is likely to be included in an upcoming Expo SDK release.
+
+# Installation in bare React Native projects
+
+For bare React Native projects, you must ensure that you have [installed and configured the `expo` package](https://docs.expo.dev/bare/installing-expo-modules/) before continuing.
+
+### Add the package to your npm dependencies
+
+```
+npx expo install expo-linking
+```
+
+# Contributing
+
+Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
+~~~
+
+# [expo-localization@16.0.1](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -15021,7 +15091,7 @@ Run `npx pod-install` after installing the npm package.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-mail-composer@14.0.1](https://github.com/expo/expo)
+# [expo-mail-composer@14.0.2](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -15067,7 +15137,7 @@ Run `npx pod-install` after installing the npm package.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-manifests@0.15.4](https://github.com/expo/expo)
+# [expo-manifests@0.15.5](https://github.com/expo/expo)
 
 ~~~
 # expo-manifests
@@ -15079,7 +15149,7 @@ Code to parse and use Expo and Expo Updates manifests.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-modules-autolinking@2.0.2](https://github.com/expo/expo)
+# [expo-modules-autolinking@2.0.5](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -15116,7 +15186,7 @@ npm install expo-modules-autolinking
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-modules-core@2.0.6](https://github.com/expo/expo)
+# [expo-modules-core@2.1.3](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -15219,7 +15289,7 @@ You can read more about the scripts and libraries used in the examples above in 
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-notifications@0.29.8](https://github.com/expo/expo)
+# [expo-notifications@0.29.12](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -17225,7 +17295,7 @@ export interface NotificationAction {
 ```
 ~~~
 
-# [expo-sharing@13.0.0](https://github.com/expo/expo)
+# [expo-sharing@13.0.1](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -17267,7 +17337,7 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-sqlite@15.0.3](https://github.com/expo/expo)
+# [expo-sqlite@15.0.6](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -17331,7 +17401,7 @@ $ ./scripts/replace_symbols.ts vendor/sqlcipher
 ```
 ~~~
 
-# [expo-status-bar@2.0.0](https://github.com/expo/expo)
+# [expo-status-bar@2.0.1](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -17378,7 +17448,7 @@ Run `npx pod-install` after installing the npm package.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-system-ui@4.0.4](https://github.com/expo/expo)
+# [expo-system-ui@4.0.7](https://github.com/expo/expo)
 
 ~~~
 # expo-system-ui
@@ -17410,7 +17480,7 @@ Contributions are very welcome! Please refer to guidelines described in the [con
 [expo-modules]: https://docs.expo.dev/bare/installing-expo-modules/
 ~~~
 
-# [expo-task-manager@12.0.3](https://github.com/expo/expo)
+# [expo-task-manager@12.0.4](https://github.com/expo/expo)
 
 ~~~
 # expo-task-manager
@@ -17469,7 +17539,7 @@ Native interface for modules that optionally depend on expo-updates, e.g. expo-d
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-web-browser@14.0.1](https://github.com/expo/expo)
+# [expo-web-browser@14.0.2](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -17515,7 +17585,7 @@ Run `npx pod-install` after installing the npm package.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo@52.0.11](https://github.com/expo/expo)
+# [expo@52.0.25](https://github.com/expo/expo)
 
 ~~~
 # expo
@@ -35262,7 +35332,7 @@ cd example && npm run ios
 ```
 ~~~
 
-# [react-native-view-shot@4.0.2](https://github.com/gre/react-native-view-shot)
+# [react-native-view-shot@4.0.3](https://github.com/gre/react-native-view-shot)
 
 ~~~
 The MIT License (MIT)
@@ -35288,7 +35358,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [react-native-webview@13.12.2](https://github.com/react-native-webview/react-native-webview)
+# [react-native-webview@13.12.5](https://github.com/react-native-webview/react-native-webview)
 
 ~~~
 MIT License
@@ -35340,7 +35410,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [react-native@0.76.3](https://github.com/facebook/react-native)
+# [react-native@0.76.6](https://github.com/facebook/react-native)
 
 ~~~
 MIT License
@@ -39941,7 +40011,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ~~~
 
-# [unimodules-app-loader@5.0.0](https://github.com/expo/expo)
+# [unimodules-app-loader@5.0.1](https://github.com/expo/expo)
 
 ~~~
 # unimodules-app-loader
