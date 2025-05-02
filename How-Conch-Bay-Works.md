@@ -2,7 +2,8 @@ People may ask how Conch Bay works and why a 3rd party app can access SplatNet 3
 
 # Token Generation
 
-Token generation is the first step of logging in in Conch Bay, and it is also the most important part of Conch Bay. You can check the [login flow](https://github.com/JoneWang/imink/wiki/imink-API-Documentation#f-api-2022-8-24-update) of imink. Conch Bay works similarly to imink except for the final part.
+Token generation is the first step of logging in in Conch Bay, and it is also the most important part of Conch Bay. You can check [imink login flow](https://github.com/JoneWang/imink/wiki/imink-API-Documentation#f-api-2022-8-24-update) and [nxapi f-generation API
+](https://github.com/samuelthomas2774/nxapi-znca-api/blob/docs/docs/end-user-help.md). Conch Bay works similarly to imink except for the final part.
 
 Conch Bay will try to get the session token at the very beginning. The session token is valid for 2 years and can only be revoked by changing the security option (e.g., password) of the Nintendo Account. The session token is the entry of the Nintendo Account logging in process. Then from the session token, Conch Bay will acquire the web service token, country, and preferred language. The web service token is valid for about 2.5 hours, it is the entry of the Nintendo Switch Online service. Last, Conch Bay will get the bullet token, which is the entry of SplatNet 3, valid for only 2 hours.
 
