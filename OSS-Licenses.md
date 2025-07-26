@@ -4526,7 +4526,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@hacceuee/s3-pixel-icons@2.4.1](https://github.com/hacceuee/s3-pixel-icons)
+# [@hacceuee/s3-pixel-icons@3.1.2](https://github.com/hacceuee/s3-pixel-icons)
 
 ~~~
 Copyright (C) 2023 by hacceuee
@@ -14612,7 +14612,7 @@ Run `npx pod-install` after installing the npm package.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-build-properties@0.13.2](https://github.com/expo/expo)
+# [expo-build-properties@0.13.3](https://github.com/expo/expo)
 
 ~~~
 # expo-build-properties
@@ -17892,7 +17892,7 @@ Run `npx pod-install` after installing the npm package.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo@52.0.46](https://github.com/expo/expo)
+# [expo@52.0.47](https://github.com/expo/expo)
 
 ~~~
 # expo
