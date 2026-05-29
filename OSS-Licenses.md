@@ -7894,7 +7894,7 @@ To run the tests in this package, run the following commands from the React Nati
 2. `yarn jest packages/virtualized-lists`.
 ~~~
 
-# [@shopify/flash-list@1.7.6](https://github.com/Shopify/flash-list)
+# [@shopify/flash-list@1.8.3](https://github.com/Shopify/flash-list)
 
 ~~~
 Copyright 2022-present, Shopify Inc.
