@@ -4896,7 +4896,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@expo/cli@54.0.24](https://github.com/expo/expo)
+# [@expo/cli@54.0.25](https://github.com/expo/expo)
 
 ~~~
 <!-- Title -->
@@ -5568,6 +5568,32 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
+# [@expo/json-file@10.0.16](https://github.com/expo/expo)
+
+~~~
+The MIT License (MIT)
+
+Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+~~~
+
 # [@expo/json-file@10.2.0](https://github.com/expo/expo)
 
 ~~~
@@ -5594,7 +5620,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@expo/metro-config@54.0.15](https://github.com/expo/expo)
+# [@expo/metro-config@54.0.16](https://github.com/expo/expo)
 
 ~~~
 The MIT License (MIT)
@@ -5700,6 +5726,19 @@ SOFTWARE.
 ~~~
 
 # [@expo/plist@0.4.8](https://github.com/expo/expo)
+
+~~~
+<!-- Title -->
+<h1 align="center">
+👋 Welcome to <br><code>@expo/plist</code>
+</h1>
+
+<p align="center">A macOS Plist parser/builder for Node.js and browsers.</p>
+
+Forked from this [repo](https://github.com/TooTallNate/plist.js).
+~~~
+
+# [@expo/plist@0.4.9](https://github.com/expo/expo)
 
 ~~~
 <!-- Title -->
@@ -10520,7 +10559,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ~~~
 
-# [babel-preset-expo@54.0.10](https://github.com/expo/expo)
+# [babel-preset-expo@54.0.11](https://github.com/expo/expo)
 
 ~~~
 # babel-preset-expo
@@ -16488,7 +16527,7 @@ You can change the `com.apple.developer.icloud-container-environment` entitlemen
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-file-system@19.0.22](https://github.com/expo/expo)
+# [expo-file-system@19.0.23](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -16535,7 +16574,7 @@ No additional set up necessary.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-font@14.0.11](https://github.com/expo/expo)
+# [expo-font@14.0.12](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -16747,7 +16786,7 @@ Run `npx pod-install` after installing the npm package.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-localization@17.0.8](https://github.com/expo/expo)
+# [expo-localization@17.0.9](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -16851,7 +16890,7 @@ Code to parse and use Expo and Expo Updates manifests.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo-modules-autolinking@3.0.25](https://github.com/expo/expo)
+# [expo-modules-autolinking@3.0.26](https://github.com/expo/expo)
 
 ~~~
 <p>
@@ -17029,7 +17068,7 @@ Please refer to our [notification guides](https://docs.expo.dev/push-notificatio
 - [Documentation for the main branch](https://docs.expo.dev/versions/unversioned/sdk/notifications/)
 ~~~
 
-# [expo-server@1.0.6](https://github.com/expo/expo)
+# [expo-server@1.0.7](https://github.com/expo/expo)
 
 ~~~
 Server API for Expo Router projects
@@ -17325,7 +17364,7 @@ Run `npx pod-install` after installing the npm package.
 Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
 ~~~
 
-# [expo@54.0.34](https://github.com/expo/expo)
+# [expo@54.0.35](https://github.com/expo/expo)
 
 ~~~
 # expo
