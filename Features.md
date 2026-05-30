@@ -1,57 +1,57 @@
-You can use Conch Bay to view schedules and SplatNet Shop, import results, and analyze stats and trends without logging in.
+Conch Bay lets you view schedules and the SplatNet Shop, import results, and analyze stats and trends without logging in.
 
-Logging in will allow you to load results and friends, view gears, and access SplatNet 3.
+Logging in unlocks additional features, including loading results and friends, viewing gears, and accessing SplatNet 3.
 
-Here are also some of the advanced features in Conch Bay that can be part of your Splatoon 3 experience.
+The sections below highlight features that can make Conch Bay part of your Splatoon 3 routine.
 
 # Auto Refresh
 
-You can enable auto refresh by pressing on the button that floats to the bottom right of the home page (`🔁`), or you can enable it by pressing on `Auto Refresh` in `Support` below the homepage.
+Enable auto refresh from the floating button at the bottom right of the home page (`🔁`), or by selecting `Auto Refresh` in `Settings & Support` at the bottom of the home page.
 
-Conch Bay will refresh for new results automatically every 10 seconds. The process is faster than the usual refresh, as it only checks the most recent result, rather than the entire result from Regular Battle to Eggstra work.
+When auto refresh is enabled, Conch Bay checks for new results every 10 seconds. This is faster than a full refresh because it only checks the most recent result instead of scanning everything from Regular Battles to Eggstra Work.
 
 # Background Refresh
 
-You can enable background refresh by pressing on `Background Refresh` in `Support` below the homepage.
+Enable background refresh by selecting `Background Refresh` in `Settings & Support` at the bottom of the home page.
 
-When Conch Bay is running in the background and [Background App Refresh](https://support.apple.com/en-us/118408) is enabled, Conch Bay will automatically check for new results every 15 minutes. On iOS, the interval for auto refresh may be extended. When Conch Bay detects new results, it will send a [notification](https://support.apple.com/en-us/108781).
+When Conch Bay is running in the background and [Background App Refresh](https://support.apple.com/en-us/118408) is enabled, Conch Bay checks for new results about every 15 minutes. iOS may extend this interval depending on system conditions. When new results are found, Conch Bay sends a [notification](https://support.apple.com/en-us/108781).
 
 # Salmon Run Friendly Mode
 
-You can enable Salmon Run friendly mode by pressing on `Salmon Run Friendly Mode` in `Support` below the homepage.
+Enable Salmon Run Friendly Mode by selecting `Salmon Run Friendly Mode` in `Settings & Support` at the bottom of the home page.
 
-When Salmon Run friendly mode is enabled, all Salmon Run-related components will be located prior to battle-related components, including schedules, quick filters, stats and trends.
+When this mode is enabled, Salmon Run-related content appears before battle-related content, including schedules, quick filters, stats, and trends.
 
 # Filter Results
 
-You can filter results by pressing on the filter button (the button looks like a filter) or quick filters. You can also clear filters by long pressing on the filter button.
+You can filter results by using the filter button or quick filters. Long press the filter button to clear active filters.
 
-Filters are applied to results, stats, trends and rotations.
+Filters apply to results, stats, trends, and rotations.
 
-## Filter Results by Player Played With
+## Filter by Player
 
-You can only filter modes, rules, stages and weapons in the filter view, but you can filter players played with in any player view by pressing on `View Battles and Jobs with This Player`.
+The filter view supports filtering by modes, rules, stages, and weapons. To filter by players you have played with, open any player view and select `View Battles and Jobs with This Player`.
 
-# Analyze Results Stats and Trends
+# Analyze Stats and Trends
 
-You can analyze results stats and trends by pressing on `Stats` and `Trends`
+Open `Stats` or `Trends` to analyze your results.
 
-In the trends view, you can choose dimensions by pressing on tags. You can also see the team's average by long pressing on tags.
+In the trends view, select tags to choose dimensions. Long press a tag to show the team's average.
 
-You can also analyze results stats according to rotations by pressing on the title of each results group or any rotation in `Rotations`.
+You can also analyze stats by rotation by selecting the title of a result group, or by selecting any rotation in `Rotations`.
 
 # View Gears
 
-You can view gears by pressing on `Gears`.
+Select `Gears` to view gears.
 
-# Analyze Build with sendou.ink
+# Analyze Builds with sendou.ink
 
-You can analyze the build of a player with sendou.ink by pressing on `Analyze Build` in any player view.
+In any player view, select `Analyze Build` to analyze that player's build with sendou.ink.
 
-Conch Bay will open an external site for build analysis. sendou.ink Build Analyzer is not optimized for mobile devices and you may have to wait for components to be loaded.
+Conch Bay opens an external site for build analysis. The sendou.ink Build Analyzer is not optimized for mobile devices, and some components may take time to load.
 
 # View X Rankings with splat.top
 
-You can view historical X rankings with splat.top by pressing on `View X Rankings` in any player view.
+In any player view, select `View X Rankings` to view historical X rankings with splat.top.
 
-Conch Bay will open an external site for X rankings.
+Conch Bay opens an external site for X rankings.
