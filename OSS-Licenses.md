@@ -6023,7 +6023,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
-# [@hacceuee/s3-pixel-icons@3.1.2](https://github.com/hacceuee/s3-pixel-icons)
+# [@hacceuee/s3-pixel-icons@3.2.1](https://github.com/hacceuee/s3-pixel-icons)
 
 ~~~
 Copyright (C) 2023 by hacceuee
